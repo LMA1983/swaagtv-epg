@@ -19,94 +19,6 @@
     <display-name>NY 48 (WWON-TV)</display-name>
     <display-name>WWON-TV</display-name>
   </channel>
-  <programme start="20261127050000 -0600" stop="20261127070000 -0600" channel="swaagtv">
-    <title>She Is King (2017)</title>
-    <desc>A young woman from a rural village moves to Johannesburg.</desc>
-  </programme>
-  <programme start="20261127070000 -0600" stop="20261127073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261127073000 -0600" stop="20261127080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261127080000 -0600" stop="20261127083000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261127083000 -0600" stop="20261127090000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261127090000 -0600" stop="20261127110000 -0600" channel="swaagtv">
-    <title>Will to Love (2015)</title>
-    <desc>The CEO of a company has to find a wife within 90 days to inherit his grandfather's company and estate.</desc>
-  </programme>
-  <programme start="20261127110000 -0600" stop="20261127113000 -0600" channel="swaagtv">
-    <title>Black Tax</title>
-    <desc>Boots and Blackmail Thuli hides expensive boots after criticizing overspending; Menzi involves her in a styling gel scheme.</desc>
-  </programme>
-  <programme start="20261127113000 -0600" stop="20261127120000 -0600" channel="swaagtv">
-    <title>Finest Homes</title>
-    <desc>A look at a Georgian-style family home in the leafy suburb of Bryanston.</desc>
-  </programme>
-  <programme start="20261127120000 -0600" stop="20261127140000 -0600" channel="swaagtv">
-    <title>Christmas in Carolina (2020)</title>
-    <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
-  </programme>
-  <programme start="20261127140000 -0600" stop="20261127160000 -0600" channel="swaagtv">
-    <title>Klippers (2018)</title>
-    <desc>An assassin is sent by his psychotic employer to kill his ex-wife. In his quest to accomplish his task, he becomes familiar with his target, making his mission difficult. Now, he must face the consequences of his actions.</desc>
-  </programme>
-  <programme start="20261127160000 -0600" stop="20261127180000 -0600" channel="swaagtv">
-    <title>Grandma's House (2016)</title>
-    <desc>A young woman recounts how her life changed after she moved in with her grandmother.</desc>
-  </programme>
-  <programme start="20261127180000 -0600" stop="20261127183000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261127183000 -0600" stop="20261127190000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Ciara; Ne-Yo Ciara; Ne-Yo.</desc>
-  </programme>
-  <programme start="20261127190000 -0600" stop="20261127200000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Lerato and Andile struggle to share Jacob's flat and attention; Prospero challenges Jacob's family loyalty.</desc>
-  </programme>
-  <programme start="20261127200000 -0600" stop="20261127220000 -0600" channel="swaagtv">
-    <title>Another Christmas (2022)</title>
-    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
-  </programme>
-  <programme start="20261127220000 -0600" stop="20261128000000 -0600" channel="swaagtv">
-    <title>Will to Love (2015)</title>
-    <desc>The CEO of a company has to find a wife within 90 days to inherit his grandfather's company and estate.</desc>
-  </programme>
-  <programme start="20261128000000 -0600" stop="20261128003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261128003000 -0600" stop="20261128010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261128010000 -0600" stop="20261128013000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261128013000 -0600" stop="20261128020000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261128020000 -0600" stop="20261128043000 -0600" channel="swaagtv">
-    <title>Frat House (2013)</title>
-    <desc>Price steals the identity of a cop and hides out at his cousin's fraternity. Price tries to pose as a frat brother while dodging the brothers' flirtations.</desc>
-  </programme>
-  <programme start="20261128043000 -0600" stop="20261128050000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
   <programme start="20261128050000 -0600" stop="20261128070000 -0600" channel="swaagtv">
     <title>Klippers (2018)</title>
     <desc>An assassin is sent by his psychotic employer to kill his ex-wife. In his quest to accomplish his task, he becomes familiar with his target, making his mission difficult. Now, he must face the consequences of his actions.</desc>
@@ -1326,45 +1238,93 @@
     <title>Black American Experience</title>
     <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
   </programme>
-  <programme start="20261127003000 -0600" stop="20261127022500 -0600" channel="nost">
-    <title>Salome, Where She Danced</title>
-    <desc>(1945, TV-PG) Starring Yvonne De Carlo, Rod Cameron and David Bruce. A famous Viennese ballerina flees Europe during the Austro-Prussian War and falls in love with an American bandit who looks like her deceased royal lover.</desc>
+  <programme start="20261211050000 -0600" stop="20261211070000 -0600" channel="swaagtv">
+    <title>Troubled Waters (2012)</title>
+    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261127022500 -0600" stop="20261127040500 -0600" channel="nost">
-    <title>Rescue from Gilligan's Island</title>
-    <desc>(1978, TV-PG) The castaways must try to readjust to life in civilization after they are rescued from the island.</desc>
+  <programme start="20261211070000 -0600" stop="20261211073000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261127040500 -0600" stop="20261127054500 -0600" channel="nost">
-    <title>Seven Alone</title>
-    <desc>(1974, G) Starring Dewey Martin, Anne Collings and Aldo Ray. A frontier family crosses the U.S. by wagon train, hoping for a better life in the Oregon Territory.</desc>
+  <programme start="20261211073000 -0600" stop="20261211080000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261127054500 -0600" stop="20261127080000 -0600" channel="nost">
-    <title>The Glenn Miller Story</title>
-    <desc>(1954, TV-G, ★★★★☆) The life of legendary bandleader Glenn Miller comes to life, tracing his rise from struggling trombonist to swing-era icon whose music defined a generation. James Stewart stars in this uplifting musical biography filled with timeless hits and heartfelt moments.</desc>
+  <programme start="20261211080000 -0600" stop="20261211083000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261127080000 -0600" stop="20261127110000 -0600" channel="nost">
-    <title>My Fair Lady</title>
-    <desc>(1964, G, ★★★★★) A celebrated phonetics professor wagers that he can transform a spirited Cockney flower seller into a refined society lady, setting off a witty battle of manners, class and identity. Audrey Hepburn and Rex Harrison star in this lavish, Academy Award-winning musical.</desc>
+  <programme start="20261211083000 -0600" stop="20261211090000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261127110000 -0600" stop="20261127141000 -0600" channel="nost">
-    <title>The Sound of Music</title>
-    <desc>(1965, G, ★★★★★) Starring Julie Andrews, Christopher Plummer and Eleanor Parker. A spirited young governess brings music, joy and love to the von Trapp family, even as the rising threat of war forces them to make a courageous escape.</desc>
+  <programme start="20261211090000 -0600" stop="20261211110000 -0600" channel="swaagtv">
+    <title>When it Comes Around (2018)</title>
+    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
   </programme>
-  <programme start="20261127141000 -0600" stop="20261127190000 -0600" channel="nost">
-    <title>Cleopatra</title>
-    <desc>(1963, G, ★★★★☆) The legendary Queen of Egypt becomes entangled in political intrigue and romance with two of Rome’s most powerful leaders. Elizabeth Taylor, Richard Burton, Rex Harrison, Roddy McDowall.</desc>
+  <programme start="20261211110000 -0600" stop="20261211113000 -0600" channel="swaagtv">
+    <title>Black Tax</title>
+    <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
   </programme>
-  <programme start="20261127190000 -0600" stop="20261127211500 -0600" channel="nost">
-    <title>Robin and the 7 Hoods</title>
-    <desc>(1964, TV-G, ★★★☆☆) In Prohibition-era Chicago, a mobster with a conscience takes on corrupt rivals while helping the less fortunate, Robin Hood–style. Frank Sinatra leads the Rat Pack alongside Dean Martin and Sammy Davis Jr. in this musical crime comedy filled with swagger and song.</desc>
+  <programme start="20261211113000 -0600" stop="20261211120000 -0600" channel="swaagtv">
+    <title>Finest Homes</title>
+    <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
   </programme>
-  <programme start="20261127211500 -0600" stop="20261127230000 -0600" channel="nost">
-    <title>Gidget</title>
-    <desc>(1959, NR, ★★★) Starring Sandra Dee, James Darren and Cliff Robertson. A teenage girl discovers surfing, summer romance and newfound independence during a life-changing vacation at the beach.</desc>
+  <programme start="20261211120000 -0600" stop="20261211140000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
   </programme>
-  <programme start="20261127230000 -0600" stop="20261128005000 -0600" channel="nost">
-    <title>I Married Wyatt Earp</title>
-    <desc>(1983, TV-PG) Starring Marie Osmond and Bruce Boxleitner. Based on the memoirs of Josephine Marcus Earp, a young opera singer from San Francisco, this docudrama tells the story of how she became the wife of legendary lawman Wyatt Earp. Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent</desc>
+  <programme start="20261211140000 -0600" stop="20261211160000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
+  </programme>
+  <programme start="20261211160000 -0600" stop="20261211180000 -0600" channel="swaagtv">
+    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
+    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  </programme>
+  <programme start="20261211180000 -0600" stop="20261211183000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261211183000 -0600" stop="20261211190000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211200000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
+  </programme>
+  <programme start="20261211200000 -0600" stop="20261211220000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  </programme>
+  <programme start="20261211220000 -0600" stop="20261212000000 -0600" channel="swaagtv">
+    <title>When it Comes Around (2018)</title>
+    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
+  </programme>
+  <programme start="20261212000000 -0600" stop="20261212003000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212003000 -0600" stop="20261212010000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212010000 -0600" stop="20261212013000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212013000 -0600" stop="20261212020000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212020000 -0600" stop="20261212043000 -0600" channel="swaagtv">
+    <title>Forbidden Fruits (2006)</title>
+    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
+  </programme>
+  <programme start="20261212043000 -0600" stop="20261212050000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
   <programme start="20261128005000 -0600" stop="20261128031500 -0600" channel="nost">
     <title>Star Trek: The Motion Picture</title>
@@ -1477,57 +1437,6 @@
   <programme start="20261129205000 -0600" stop="20261130000000 -0600" channel="nost">
     <title>Gunfight at the O.K. Corral</title>
     <desc>(1957, NR, ★★★★☆) Lawman Wyatt Earp joins forces with gambler and gunslinger Doc Holliday as tensions with a ruthless outlaw clan build toward the legendary showdown at the O.K. Corral. Burt Lancaster and Kirk Douglas star in this classic Western. Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent</desc>
-  </programme>
-  <programme start="20261126220000 -0600" stop="20261127040000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Programming</title>
-  </programme>
-  <programme start="20261127040000 -0600" stop="20261127050000 -0600" channel="TVC.caribbean">
-    <title>Morning Inspiration</title>
-  </programme>
-  <programme start="20261127050000 -0600" stop="20261127060000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261127060000 -0600" stop="20261127080000 -0600" channel="TVC.caribbean">
-    <title>Island Tea</title>
-  </programme>
-  <programme start="20261127080000 -0600" stop="20261127090000 -0600" channel="TVC.caribbean">
-    <title>Main Event</title>
-  </programme>
-  <programme start="20261127090000 -0600" stop="20261127093000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261127093000 -0600" stop="20261127100000 -0600" channel="TVC.caribbean">
-    <title>Inside Government</title>
-  </programme>
-  <programme start="20261127100000 -0600" stop="20261127110000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261127110000 -0600" stop="20261127130000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Concert</title>
-  </programme>
-  <programme start="20261127130000 -0600" stop="20261127150000 -0600" channel="TVC.caribbean">
-    <title>Sports</title>
-  </programme>
-  <programme start="20261127150000 -0600" stop="20261127153000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261127153000 -0600" stop="20261127160000 -0600" channel="TVC.caribbean">
-    <title>Inside Government</title>
-  </programme>
-  <programme start="20261127160000 -0600" stop="20261127170000 -0600" channel="TVC.caribbean">
-    <title>Main Event</title>
-  </programme>
-  <programme start="20261127170000 -0600" stop="20261127180000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261127180000 -0600" stop="20261127190000 -0600" channel="TVC.caribbean">
-    <title>JIFE Music Show</title>
-  </programme>
-  <programme start="20261127190000 -0600" stop="20261127210000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Concert</title>
-  </programme>
-  <programme start="20261127210000 -0600" stop="20261127220000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
   </programme>
   <programme start="20261127220000 -0600" stop="20261128040000 -0600" channel="TVC.caribbean">
     <title>Caribbean Programming</title>
@@ -2216,36 +2125,56 @@
   <programme start="20261210210000 -0600" stop="20261210220000 -0600" channel="TVC.caribbean">
     <title>Caribbean News World</title>
   </programme>
-  <programme start="20261126220000 -0600" stop="20261127140000 -0600" channel="ZIZ.tv">
-    <title>Archive Classics</title>
-    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
+  <programme start="20261210220000 -0600" stop="20261211040000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Programming</title>
   </programme>
-  <programme start="20261127140000 -0600" stop="20261127150000 -0600" channel="ZIZ.tv">
-    <title>Afternoon Line-Up</title>
-    <desc>Community programming and features</desc>
+  <programme start="20261211040000 -0600" stop="20261211050000 -0600" channel="TVC.caribbean">
+    <title>Morning Inspiration</title>
   </programme>
-  <programme start="20261127150000 -0600" stop="20261127160000 -0600" channel="ZIZ.tv">
-    <title>Community Spotlight</title>
-    <desc>Stories from across the Federation</desc>
+  <programme start="20261211050000 -0600" stop="20261211060000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
-  <programme start="20261127160000 -0600" stop="20261127170000 -0600" channel="ZIZ.tv">
-    <title>Health Wise</title>
-    <desc>The medical and wellness show</desc>
+  <programme start="20261211060000 -0600" stop="20261211080000 -0600" channel="TVC.caribbean">
+    <title>Island Tea</title>
   </programme>
-  <programme start="20261127170000 -0600" stop="20261127180000 -0600" channel="ZIZ.tv">
-    <title>ZIZ Evening News</title>
-    <desc>The day's headlines, live</desc>
+  <programme start="20261211080000 -0600" stop="20261211090000 -0600" channel="TVC.caribbean">
+    <title>Main Event</title>
   </programme>
-  <programme start="20261127180000 -0600" stop="20261127190000 -0600" channel="ZIZ.tv">
-    <title>Federation Focus</title>
-    <desc>In-depth interviews and analysis</desc>
+  <programme start="20261211090000 -0600" stop="20261211093000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
   </programme>
-  <programme start="20261127190000 -0600" stop="20261127200000 -0600" channel="ZIZ.tv">
-    <title>Live Local Show</title>
+  <programme start="20261211093000 -0600" stop="20261211100000 -0600" channel="TVC.caribbean">
+    <title>Inside Government</title>
   </programme>
-  <programme start="20261127200000 -0600" stop="20261127220000 -0600" channel="ZIZ.tv">
-    <title>Policing With You</title>
-    <desc>Public safety with the Police Force</desc>
+  <programme start="20261211100000 -0600" stop="20261211110000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211130000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Concert</title>
+  </programme>
+  <programme start="20261211130000 -0600" stop="20261211150000 -0600" channel="TVC.caribbean">
+    <title>Sports</title>
+  </programme>
+  <programme start="20261211150000 -0600" stop="20261211153000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
+  </programme>
+  <programme start="20261211153000 -0600" stop="20261211160000 -0600" channel="TVC.caribbean">
+    <title>Inside Government</title>
+  </programme>
+  <programme start="20261211160000 -0600" stop="20261211170000 -0600" channel="TVC.caribbean">
+    <title>Main Event</title>
+  </programme>
+  <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261211180000 -0600" stop="20261211190000 -0600" channel="TVC.caribbean">
+    <title>JIFE Music Show</title>
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211210000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Concert</title>
+  </programme>
+  <programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
   <programme start="20261127220000 -0600" stop="20261128140000 -0600" channel="ZIZ.tv">
     <title>Archive Classics</title>
@@ -2628,128 +2557,36 @@
     <title>Policing With You</title>
     <desc>Public safety with the Police Force</desc>
   </programme>
-  <programme start="20261126040000 -0600" stop="20261126040500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261210220000 -0600" stop="20261211140000 -0600" channel="ZIZ.tv">
+    <title>Archive Classics</title>
+    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
   </programme>
-  <programme start="20261126040500 -0600" stop="20261126050000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261211140000 -0600" stop="20261211150000 -0600" channel="ZIZ.tv">
+    <title>Afternoon Line-Up</title>
+    <desc>Community programming and features</desc>
   </programme>
-  <programme start="20261126050000 -0600" stop="20261126050500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261211150000 -0600" stop="20261211160000 -0600" channel="ZIZ.tv">
+    <title>Community Spotlight</title>
+    <desc>Stories from across the Federation</desc>
   </programme>
-  <programme start="20261126050500 -0600" stop="20261126053000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261211160000 -0600" stop="20261211170000 -0600" channel="ZIZ.tv">
+    <title>Health Wise</title>
+    <desc>The medical and wellness show</desc>
   </programme>
-  <programme start="20261126053000 -0600" stop="20261126060000 -0600" channel="WESN.tt">
-    <title>France 24</title>
+  <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="ZIZ.tv">
+    <title>ZIZ Evening News</title>
+    <desc>The day's headlines, live</desc>
   </programme>
-  <programme start="20261126060000 -0600" stop="20261126070000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
+  <programme start="20261211180000 -0600" stop="20261211190000 -0600" channel="ZIZ.tv">
+    <title>Federation Focus</title>
+    <desc>In-depth interviews and analysis</desc>
   </programme>
-  <programme start="20261126070000 -0600" stop="20261126070500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261211190000 -0600" stop="20261211200000 -0600" channel="ZIZ.tv">
+    <title>Live Local Show</title>
   </programme>
-  <programme start="20261126070500 -0600" stop="20261126073000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261126073000 -0600" stop="20261126080000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126080000 -0600" stop="20261126080500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126080500 -0600" stop="20261126083000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261126083000 -0600" stop="20261126090000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261126090000 -0600" stop="20261126090500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126090500 -0600" stop="20261126093000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261126093000 -0600" stop="20261126100000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126100000 -0600" stop="20261126100500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126100500 -0600" stop="20261126110000 -0600" channel="WESN.tt">
-    <title>What's Up Doc (Season 3) (Repeat)</title>
-  </programme>
-  <programme start="20261126110000 -0600" stop="20261126110500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126110500 -0600" stop="20261126120000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126120000 -0600" stop="20261126120500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126120500 -0600" stop="20261126123000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126123000 -0600" stop="20261126140000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261126140000 -0600" stop="20261126140500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126140500 -0600" stop="20261126143000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126143000 -0600" stop="20261126150000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126150000 -0600" stop="20261126150500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126150500 -0600" stop="20261126153000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261126153000 -0600" stop="20261126160000 -0600" channel="WESN.tt">
-    <title>Psyched (Repeat)</title>
-  </programme>
-  <programme start="20261126160000 -0600" stop="20261126160500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261126160500 -0600" stop="20261126173000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261126173000 -0600" stop="20261126180000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261126180000 -0600" stop="20261126183000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261126183000 -0600" stop="20261126190000 -0600" channel="WESN.tt">
-    <title>WE Comedy Jam</title>
-  </programme>
-  <programme start="20261126190000 -0600" stop="20261126203000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261126203000 -0600" stop="20261126220000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261126220000 -0600" stop="20261126233000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261126233000 -0600" stop="20261127000000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261127000000 -0600" stop="20261127013000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261127013000 -0600" stop="20261127030000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261127030000 -0600" stop="20261127033000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261127033000 -0600" stop="20261127040000 -0600" channel="WESN.tt">
-    <title>Religious Program: Luminous Mysteries</title>
+  <programme start="20261211200000 -0600" stop="20261211220000 -0600" channel="ZIZ.tv">
+    <title>Policing With You</title>
+    <desc>Public safety with the Police Force</desc>
   </programme>
   <programme start="20261127040000 -0600" stop="20261127040500 -0600" channel="WESN.tt">
     <title>WESN News</title>
@@ -3984,50 +3821,131 @@
   <programme start="20261211030000 -0600" stop="20261211033000 -0600" channel="WESN.tt">
     <title>Strictly Legal</title>
   </programme>
-  <programme start="20261126235800 -0500" stop="20261127020000 -0500" channel="WWON.ny48">
-    <title lang="en">The Midnight Movie</title>
+  <programme start="20261211033000 -0600" stop="20261211040000 -0600" channel="WESN.tt">
+    <title>Religious Program: Luminous Mysteries</title>
   </programme>
-  <programme start="20261127020000 -0500" stop="20261127060000 -0500" channel="WWON.ny48">
-    <title lang="en">Late Movies &amp; Late Late Movies</title>
+  <programme start="20261211040000 -0600" stop="20261211040500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261127060000 -0500" stop="20261127100000 -0500" channel="WWON.ny48">
-    <title lang="en">The Early Show</title>
+  <programme start="20261211040500 -0600" stop="20261211050000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261127100000 -0500" stop="20261127110000 -0500" channel="WWON.ny48">
-    <title lang="en">Hawkeye &amp; The Last Of The Mohicans</title>
+  <programme start="20261211050000 -0600" stop="20261211050500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261127110000 -0500" stop="20261127120000 -0500" channel="WWON.ny48">
-    <title lang="en">Yancy Derringer</title>
+  <programme start="20261211050500 -0600" stop="20261211053000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261127120000 -0500" stop="20261127130000 -0500" channel="WWON.ny48">
-    <title lang="en">Sky King</title>
+  <programme start="20261211053000 -0600" stop="20261211060000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261127130000 -0500" stop="20261127140000 -0500" channel="WWON.ny48">
-    <title lang="en">It's About Time</title>
+  <programme start="20261211060000 -0600" stop="20261211070000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261127140000 -0500" stop="20261127150000 -0500" channel="WWON.ny48">
-    <title lang="en">Follow That Man</title>
+  <programme start="20261211070000 -0600" stop="20261211070500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261127150000 -0500" stop="20261127160000 -0500" channel="WWON.ny48">
-    <title lang="en">Lights Out</title>
+  <programme start="20261211070500 -0600" stop="20261211073000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261127160000 -0500" stop="20261127170000 -0500" channel="WWON.ny48">
-    <title lang="en">Sherlock Holmes</title>
+  <programme start="20261211073000 -0600" stop="20261211080000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261127170000 -0500" stop="20261127180000 -0500" channel="WWON.ny48">
-    <title lang="en">Decoy</title>
+  <programme start="20261211080000 -0600" stop="20261211080500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261127180000 -0500" stop="20261127190000 -0500" channel="WWON.ny48">
-    <title lang="en">The Red Skelton Show</title>
+  <programme start="20261211080500 -0600" stop="20261211083000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
   </programme>
-  <programme start="20261127190000 -0500" stop="20261127193000 -0500" channel="WWON.ny48">
-    <title lang="en">The Chad &amp; Bunny Show</title>
+  <programme start="20261211083000 -0600" stop="20261211090000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261127193000 -0500" stop="20261127200000 -0500" channel="WWON.ny48">
-    <title lang="en">Super Mega Trivia Slam</title>
+  <programme start="20261211090000 -0600" stop="20261211090500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261127200000 -0500" stop="20261127235800 -0500" channel="WWON.ny48">
-    <title lang="en">Primetime Movie Showcases</title>
+  <programme start="20261211090500 -0600" stop="20261211093000 -0600" channel="WESN.tt">
+    <title>One on One (Repeat)</title>
+  </programme>
+  <programme start="20261211093000 -0600" stop="20261211100000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211100000 -0600" stop="20261211100500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211100500 -0600" stop="20261211110000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211110500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211110500 -0600" stop="20261211120000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211120000 -0600" stop="20261211120500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211120500 -0600" stop="20261211123000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211123000 -0600" stop="20261211140000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
+  </programme>
+  <programme start="20261211140000 -0600" stop="20261211140500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211140500 -0600" stop="20261211143000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211143000 -0600" stop="20261211150000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211150000 -0600" stop="20261211150500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211150500 -0600" stop="20261211153000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261211153000 -0600" stop="20261211160000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson (Repeat)</title>
+  </programme>
+  <programme start="20261211160000 -0600" stop="20261211160500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
+  </programme>
+  <programme start="20261211160500 -0600" stop="20261211173000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
+  </programme>
+  <programme start="20261211173000 -0600" stop="20261211180000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
+  </programme>
+  <programme start="20261211180000 -0600" stop="20261211183000 -0600" channel="WESN.tt">
+    <title>One on One</title>
+  </programme>
+  <programme start="20261211183000 -0600" stop="20261211190000 -0600" channel="WESN.tt">
+    <title>Long Story Short</title>
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211203000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
+  </programme>
+  <programme start="20261211203000 -0600" stop="20261211220000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
+  </programme>
+  <programme start="20261211220000 -0600" stop="20261211233000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
+  </programme>
+  <programme start="20261211233000 -0600" stop="20261212000000 -0600" channel="WESN.tt">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261212000000 -0600" stop="20261212013000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
+  </programme>
+  <programme start="20261212013000 -0600" stop="20261212030000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
+  </programme>
+  <programme start="20261212030000 -0600" stop="20261212033000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
+  </programme>
+  <programme start="20261212033000 -0600" stop="20261212040000 -0600" channel="WESN.tt">
+    <title>Religious Program: Joyful Mysteries</title>
   </programme>
   <programme start="20261127235800 -0500" stop="20261128020000 -0500" channel="WWON.ny48">
     <title lang="en">The Midnight Movie</title>
@@ -5402,5 +5320,56 @@
   </programme>
   <programme start="20261226235800 -0500" stop="20261227013000 -0500" channel="WWON.ny48">
     <title lang="en">Chiller Night Theatre</title>
+  </programme>
+  <programme start="20261227013000 -0500" stop="20261227030000 -0500" channel="WWON.ny48">
+    <title lang="en">Livingston Presents</title>
+  </programme>
+  <programme start="20261227030000 -0500" stop="20261227090000 -0500" channel="WWON.ny48">
+    <title lang="en">Creature Triple Features</title>
+  </programme>
+  <programme start="20261227090000 -0500" stop="20261227093000 -0500" channel="WWON.ny48">
+    <title lang="en">Cooking with Vlada</title>
+  </programme>
+  <programme start="20261227093000 -0500" stop="20261227100000 -0500" channel="WWON.ny48">
+    <title lang="en">Shatkin FIRST Down</title>
+  </programme>
+  <programme start="20261227100000 -0500" stop="20261227110000 -0500" channel="WWON.ny48">
+    <title lang="en">Off the Cuff with Craig Mitchell</title>
+  </programme>
+  <programme start="20261227110000 -0500" stop="20261227120000 -0500" channel="WWON.ny48">
+    <title lang="en">Sidewalks Entertainment</title>
+  </programme>
+  <programme start="20261227120000 -0500" stop="20261227130000 -0500" channel="WWON.ny48">
+    <title lang="en">The Neil Haley Show</title>
+  </programme>
+  <programme start="20261227130000 -0500" stop="20261227140000 -0500" channel="WWON.ny48">
+    <title lang="en">Passionate Living</title>
+  </programme>
+  <programme start="20261227140000 -0500" stop="20261227150000 -0500" channel="WWON.ny48">
+    <title lang="en">History Highway</title>
+  </programme>
+  <programme start="20261227150000 -0500" stop="20261227153000 -0500" channel="WWON.ny48">
+    <title lang="en">Upstaged</title>
+  </programme>
+  <programme start="20261227153000 -0500" stop="20261227160000 -0500" channel="WWON.ny48">
+    <title lang="en">The House on the Hill</title>
+  </programme>
+  <programme start="20261227160000 -0500" stop="20261227170000 -0500" channel="WWON.ny48">
+    <title lang="en">Baby Blues Art Presents</title>
+  </programme>
+  <programme start="20261227170000 -0500" stop="20261227180000 -0500" channel="WWON.ny48">
+    <title lang="en">Woodsongs TV Show</title>
+  </programme>
+  <programme start="20261227180000 -0500" stop="20261227200000 -0500" channel="WWON.ny48">
+    <title lang="en">Demented Features</title>
+  </programme>
+  <programme start="20261227200000 -0500" stop="20261227220000 -0500" channel="WWON.ny48">
+    <title lang="en">The Mummy &amp; The Monkey</title>
+  </programme>
+  <programme start="20261227220000 -0500" stop="20261227233000 -0500" channel="WWON.ny48">
+    <title lang="en">After Hours Cinema</title>
+  </programme>
+  <programme start="20261227233000 -0500" stop="20261228020000 -0500" channel="WWON.ny48">
+    <title lang="en">Cinema Insomnia with Mr. Lobo</title>
   </programme>
 </tv>
