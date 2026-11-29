@@ -7,6 +7,7 @@ Channels:
   TVC.caribbean - Television Caribbean, weekly grid from tvcplus.net (edited by hand)
   ZIZ.tv - ZIZ TV (St. Kitts & Nevis), weekly grid from zizonline.com/tv/schedule (edited by hand)
   WESN.tt - WESN TV (Trinidad), weekday grid from wesncc.com (schedule lives in generate_wesn.py)
+  TheLoop.watc - The Loop (WATC), weekly grid from watc.tv (edited by hand)
 
 Env vars (optional): SOURCE_TZ (TV Passport display zone, default America/New_York),
 OUT_TZ (default America/Chicago), DAYS (default 14).
@@ -222,12 +223,47 @@ def fetch_wesn(days):
     return events, end
 
 
+# ---- The Loop (WATC, Atlanta): weekly grid from the schedule PDF at watc.tv ----
+# Times are Eastern. Edit by hand when the PDF changes. Mon=0 ... Sun=6.
+# Each block is an 8-hour run of (title, minutes); a day is three blocks.
+LOOP_TZ = ZoneInfo("America/New_York")
+_L_WD = [("Ozzie and Harriet",60),("The Jack Benny Show",30),("The Mickey Rooney Show",30),
+         ("Sherlock Holmes",30),("Count of Monte Cristo",30),("The Adventures of Robin Hood",30),
+         ("Annie Oakley",30),("Bonanza",60),("The Cisco Kid",30),("Frontier Doctor",30),
+         ("Dangerous Assignment",30),("Public Defender",30),("I Married Joan",30),("My Little Margie",30)]
+_L_SUN = [("Colonel March",60),("The Scarlet Pimpernel",60),("The Cisco Kid",60),("Gabby Hayes",60),
+          ("Kit Carson",60),("Stories of the Century",60),("Roy Rogers",60),("Bonanza",60)]
+_L_SAT_A = [("The Lucy Show",60),("My Hero",60),("Life with Elizabeth",30),("Petticoat Junction",30),
+            ("The Beverly Hillbillies",60),("Dusty's Trail",60),("Make Room for Daddy",60),
+            ("Password",30),("What's My Line?",30),("You Bet Your Life",60)]
+_L_SAT_B = [("The Lucy Show",60),("My Hero",60),("Life with Elizabeth",30),("Petticoat Junction",30),
+            ("The Beverly Hillbillies",60),("Dusty's Trail",60),("Scaly Adventures",60),
+            ("iShine KNECT",30),("Dragonfly TV",30),("Biz Kids",30),("Science Now",30)]
+LOOP_WEEK = {d: _L_WD * 3 for d in range(5)}
+LOOP_WEEK[5] = _L_SAT_A + _L_SAT_B + _L_SAT_A
+LOOP_WEEK[6] = _L_SUN * 3
+
+
+def fetch_loop(days):
+    start = datetime.now(LOOP_TZ).date()
+    events = []
+    for n in range(days):
+        d = start + timedelta(days=n)
+        t = datetime(d.year, d.month, d.day, 0, 0, tzinfo=LOOP_TZ)
+        for title, mins in LOOP_WEEK[d.weekday()]:
+            events.append((t, title, ""))
+            t += timedelta(minutes=mins)
+    end = datetime.combine(start + timedelta(days=days), datetime.min.time(), tzinfo=LOOP_TZ)
+    return events, end
+
+
 CHANNELS = [
     ("swaagtv", "SWAAGTV", fetch_swaag),
     ("nost", "NOST - The Nostalgia Network", fetch_nost),
     ("TVC.caribbean", "Television Caribbean (TVC)", fetch_tvc),
     ("ZIZ.tv", "ZIZ TV (Channel 5)", fetch_ziz),
     ("WESN.tt", "WESN TV", fetch_wesn),
+    ("TheLoop.watc", "The Loop (WATC)", fetch_loop),
 ]
 
 
