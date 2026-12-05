@@ -22,97 +22,13 @@
     <display-name>NY 48 (WWON-TV)</display-name>
     <display-name>WWON-TV</display-name>
   </channel>
-  <programme start="20261204040000 -0600" stop="20261204060000 -0600" channel="swaagtv">
-    <title>Gifted The King</title>
-    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
-  </programme>
-  <programme start="20261204060000 -0600" stop="20261204063000 -0600" channel="swaagtv">
+  <programme start="20261205050000 -0600" stop="20261205053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261204063000 -0600" stop="20261204070000 -0600" channel="swaagtv">
+  <programme start="20261205053000 -0600" stop="20261205060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261204070000 -0600" stop="20261204073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261204073000 -0600" stop="20261204080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261204080000 -0600" stop="20261204100000 -0600" channel="swaagtv">
-    <title>Christmas Staycation (2015)</title>
-    <desc>Kassandra hopes that Santa will bring her a puppy for Christmas when her parents refuse to make that commitment.</desc>
-  </programme>
-  <programme start="20261204100000 -0600" stop="20261204103000 -0600" channel="swaagtv">
-    <title>Black Tax</title>
-    <desc>Back to School Sizwe takes over Zak's school assignment; Martha tries to matchmake for Thuli.</desc>
-  </programme>
-  <programme start="20261204103000 -0600" stop="20261204110000 -0600" channel="swaagtv">
-    <title>Finest Homes</title>
-    <desc>A look at a true minimalist designed home in Kempton Park, Johannesburg; architect Dominique Fourie and homeowner Rosa Smith discuss the home.</desc>
-  </programme>
-  <programme start="20261204110000 -0600" stop="20261204130000 -0600" channel="swaagtv">
-    <title>Another Christmas (2022)</title>
-    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
-  </programme>
-  <programme start="20261204130000 -0600" stop="20261204150000 -0600" channel="swaagtv">
-    <title>Hi-De-Ho (1947)</title>
-    <desc>The jealous girlfriend (Jeni Le Gon) of a possessive singer/bandleader (Cab Calloway) tries to have him killed.</desc>
-  </programme>
-  <programme start="20261204150000 -0600" stop="20261204170000 -0600" channel="swaagtv">
-    <title>Desecration (2017)</title>
-    <desc>An extramarital affair threatens a man's perfect family when his free-spirited conquest wants more and is willing to go great lengths to achieve it.</desc>
-  </programme>
-  <programme start="20261204170000 -0600" stop="20261204173000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261204173000 -0600" stop="20261204180000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Neyo Music artists share trade secrets and intimate moments from their professional careers.</desc>
-  </programme>
-  <programme start="20261204180000 -0600" stop="20261204190000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Folake arrives at the Chief's safe house to discover it in a shambles.</desc>
-  </programme>
-  <programme start="20261204190000 -0600" stop="20261204210000 -0600" channel="swaagtv">
-    <title>Turning Point (2024)</title>
-    <desc>Trey navigates the hardships of urban life in Washington, D.C. His vulnerability exposes him to the harsh realities of life. Yet, it is his unwavering faith in God that propels him to triumph over obstacles.</desc>
-  </programme>
-  <programme start="20261204210000 -0600" stop="20261204230000 -0600" channel="swaagtv">
-    <title>Christmas Staycation (2015)</title>
-    <desc>Kassandra hopes that Santa will bring her a puppy for Christmas when her parents refuse to make that commitment.</desc>
-  </programme>
-  <programme start="20261204230000 -0600" stop="20261204233000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261204233000 -0600" stop="20261205000000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261205000000 -0600" stop="20261205003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261205003000 -0600" stop="20261205010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261205010000 -0600" stop="20261205033000 -0600" channel="swaagtv">
-    <title>Behind the Veil (2023)</title>
-    <desc>To the community, Stacey and Darrel are models of hope, success and strength. Behind closed doors, addiction and betrayal are ripping them apart.</desc>
-  </programme>
-  <programme start="20261205033000 -0600" stop="20261205040000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261205040000 -0600" stop="20261205060000 -0600" channel="swaagtv">
-    <title>Hi-De-Ho (1947)</title>
-    <desc>The jealous girlfriend (Jeni Le Gon) of a possessive singer/bandleader (Cab Calloway) tries to have him killed.</desc>
   </programme>
   <programme start="20261205060000 -0600" stop="20261205063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -122,97 +38,93 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261205070000 -0600" stop="20261205073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261205073000 -0600" stop="20261205080000 -0600" channel="swaagtv">
-    <title>Wonderama</title>
-    <desc>Games, celebrities, music, prizes and an interactive studio audience make for a fun family show.</desc>
-  </programme>
-  <programme start="20261205080000 -0600" stop="20261205083000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Big Boys With Big Engines Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261205083000 -0600" stop="20261205090000 -0600" channel="swaagtv">
-    <title>DreamCars</title>
-    <desc>British Convertibles Whether it is the Jaguar F-Type, the Aston Martin V8 Vantage or the Bentley Continental, English convertibles are elegant and exclusive.</desc>
-  </programme>
-  <programme start="20261205090000 -0600" stop="20261205093000 -0600" channel="swaagtv">
-    <title>Finest Homes</title>
-    <desc>A look at a true minimalist designed home in Kempton Park, Johannesburg; architect Dominique Fourie and homeowner Rosa Smith discuss the home.</desc>
+  <programme start="20261205070000 -0600" stop="20261205093000 -0600" channel="swaagtv">
+    <title>Behind the Veil (2023)</title>
+    <desc>To the community, Stacey and Darrel are models of hope, success and strength. Behind closed doors, addiction and betrayal are ripping them apart.</desc>
   </programme>
   <programme start="20261205093000 -0600" stop="20261205100000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Harlem Renaissance -- Part 1</desc>
-  </programme>
-  <programme start="20261205100000 -0600" stop="20261205103000 -0600" channel="swaagtv">
-    <title>Visa on Arrival</title>
-    <desc>Bad Thing Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
-  </programme>
-  <programme start="20261205103000 -0600" stop="20261205110000 -0600" channel="swaagtv">
-    <title>Hush</title>
-    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
-  </programme>
-  <programme start="20261205110000 -0600" stop="20261205130000 -0600" channel="swaagtv">
-    <title>Hidden Orchard Mysteries: The Case of the Air B &amp; B Robbery (2020)</title>
-    <desc>Two teenage girls become amateur detectives in their small town of Hidden Orchard, when a new Air B &amp; B in their neighborhood gets robbed.</desc>
-  </programme>
-  <programme start="20261205130000 -0600" stop="20261205150000 -0600" channel="swaagtv">
-    <title>Gifted The King</title>
-    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
-  </programme>
-  <programme start="20261205150000 -0600" stop="20261205170000 -0600" channel="swaagtv">
-    <title>Christmas Staycation (2015)</title>
-    <desc>Kassandra hopes that Santa will bring her a puppy for Christmas when her parents refuse to make that commitment.</desc>
-  </programme>
-  <programme start="20261205170000 -0600" stop="20261205180000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Folake arrives at the Chief's safe house to discover it in a shambles.</desc>
-  </programme>
-  <programme start="20261205180000 -0600" stop="20261205183000 -0600" channel="swaagtv">
-    <title>The Wild</title>
-    <desc>Set in the landscape of a five-star game lodge, this soap opera focuses on three families with financial and rooted connections to the land. Add the intrigue of rival family interests in the competitive safari industry and a classic drama unfolds.</desc>
-  </programme>
-  <programme start="20261205183000 -0600" stop="20261205210000 -0600" channel="swaagtv">
-    <title>Homeless for the Holidays (2009)</title>
-    <desc>After losing his job, a desperate man (Matt Moore) must work at a burger joint to support his family.</desc>
-  </programme>
-  <programme start="20261205210000 -0600" stop="20261205230000 -0600" channel="swaagtv">
-    <title>Another Christmas (2022)</title>
-    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
-  </programme>
-  <programme start="20261205230000 -0600" stop="20261205233000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Big Boys With Big Engines Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261205233000 -0600" stop="20261206000000 -0600" channel="swaagtv">
-    <title>DreamCars</title>
-    <desc>British Convertibles Whether it is the Jaguar F-Type, the Aston Martin V8 Vantage or the Bentley Continental, English convertibles are elegant and exclusive.</desc>
-  </programme>
-  <programme start="20261206000000 -0600" stop="20261206003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261206003000 -0600" stop="20261206010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261206010000 -0600" stop="20261206030000 -0600" channel="swaagtv">
-    <title>Hi-De-Ho (1947)</title>
-    <desc>The jealous girlfriend (Jeni Le Gon) of a possessive singer/bandleader (Cab Calloway) tries to have him killed.</desc>
-  </programme>
-  <programme start="20261206030000 -0600" stop="20261206033000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261206033000 -0600" stop="20261206040000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Neyo Music artists share trade secrets and intimate moments from their professional careers.</desc>
+  <programme start="20261205100000 -0600" stop="20261205120000 -0600" channel="swaagtv">
+    <title>Hi-De-Ho (1947)</title>
+    <desc>The jealous girlfriend (Jeni Le Gon) of a possessive singer/bandleader (Cab Calloway) tries to have him killed.</desc>
   </programme>
-  <programme start="20261206040000 -0600" stop="20261206060000 -0600" channel="swaagtv">
+  <programme start="20261205120000 -0600" stop="20261205123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261205123000 -0600" stop="20261205130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261205130000 -0600" stop="20261205133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261205133000 -0600" stop="20261205140000 -0600" channel="swaagtv">
+    <title>Wonderama</title>
+    <desc>Games, celebrities, music, prizes and an interactive studio audience make for a fun family show.</desc>
+  </programme>
+  <programme start="20261205140000 -0600" stop="20261205143000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Big Boys With Big Engines Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261205143000 -0600" stop="20261205150000 -0600" channel="swaagtv">
+    <title>DreamCars</title>
+    <desc>British Convertibles Whether it is the Jaguar F-Type, the Aston Martin V8 Vantage or the Bentley Continental, English convertibles are elegant and exclusive.</desc>
+  </programme>
+  <programme start="20261205150000 -0600" stop="20261205153000 -0600" channel="swaagtv">
+    <title>Finest Homes</title>
+    <desc>A look at a true minimalist designed home in Kempton Park, Johannesburg; architect Dominique Fourie and homeowner Rosa Smith discuss the home.</desc>
+  </programme>
+  <programme start="20261205153000 -0600" stop="20261205160000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Harlem Renaissance -- Part 1</desc>
+  </programme>
+  <programme start="20261205160000 -0600" stop="20261205163000 -0600" channel="swaagtv">
+    <title>Visa on Arrival</title>
+    <desc>Bad Thing Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
+  </programme>
+  <programme start="20261205163000 -0600" stop="20261205170000 -0600" channel="swaagtv">
+    <title>Hush</title>
+    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
+  </programme>
+  <programme start="20261205170000 -0600" stop="20261205190000 -0600" channel="swaagtv">
     <title>Hidden Orchard Mysteries: The Case of the Air B &amp; B Robbery (2020)</title>
     <desc>Two teenage girls become amateur detectives in their small town of Hidden Orchard, when a new Air B &amp; B in their neighborhood gets robbed.</desc>
+  </programme>
+  <programme start="20261205190000 -0600" stop="20261205210000 -0600" channel="swaagtv">
+    <title>Gifted The King</title>
+    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
+  </programme>
+  <programme start="20261205210000 -0600" stop="20261205230000 -0600" channel="swaagtv">
+    <title>Christmas Staycation (2015)</title>
+    <desc>Kassandra hopes that Santa will bring her a puppy for Christmas when her parents refuse to make that commitment.</desc>
+  </programme>
+  <programme start="20261205230000 -0600" stop="20261206000000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Folake arrives at the Chief's safe house to discover it in a shambles.</desc>
+  </programme>
+  <programme start="20261206000000 -0600" stop="20261206003000 -0600" channel="swaagtv">
+    <title>The Wild</title>
+    <desc>Set in the landscape of a five-star game lodge, this soap opera focuses on three families with financial and rooted connections to the land. Add the intrigue of rival family interests in the competitive safari industry and a classic drama unfolds.</desc>
+  </programme>
+  <programme start="20261206003000 -0600" stop="20261206030000 -0600" channel="swaagtv">
+    <title>Homeless for the Holidays (2009)</title>
+    <desc>After losing his job, a desperate man (Matt Moore) must work at a burger joint to support his family.</desc>
+  </programme>
+  <programme start="20261206030000 -0600" stop="20261206050000 -0600" channel="swaagtv">
+    <title>Another Christmas (2022)</title>
+    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
+  </programme>
+  <programme start="20261206050000 -0600" stop="20261206053000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Big Boys With Big Engines Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261206053000 -0600" stop="20261206060000 -0600" channel="swaagtv">
+    <title>DreamCars</title>
+    <desc>British Convertibles Whether it is the Jaguar F-Type, the Aston Martin V8 Vantage or the Bentley Continental, English convertibles are elegant and exclusive.</desc>
   </programme>
   <programme start="20261206060000 -0600" stop="20261206063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -222,95 +134,95 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261206070000 -0600" stop="20261206073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261206070000 -0600" stop="20261206090000 -0600" channel="swaagtv">
+    <title>Hi-De-Ho (1947)</title>
+    <desc>The jealous girlfriend (Jeni Le Gon) of a possessive singer/bandleader (Cab Calloway) tries to have him killed.</desc>
   </programme>
-  <programme start="20261206073000 -0600" stop="20261206080000 -0600" channel="swaagtv">
-    <title>Tomorrow's World Living Church of God</title>
-  </programme>
-  <programme start="20261206080000 -0600" stop="20261206083000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Harlem Renaissance -- Part 1</desc>
-  </programme>
-  <programme start="20261206083000 -0600" stop="20261206090000 -0600" channel="swaagtv">
+  <programme start="20261206090000 -0600" stop="20261206093000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261206090000 -0600" stop="20261206093000 -0600" channel="swaagtv">
-    <title>Real Health</title>
-  </programme>
   <programme start="20261206093000 -0600" stop="20261206100000 -0600" channel="swaagtv">
-    <title>Mind Matters</title>
-    <desc>Family Trauma</desc>
-  </programme>
-  <programme start="20261206100000 -0600" stop="20261206103000 -0600" channel="swaagtv">
-    <title>Black Tax</title>
-    <desc>Back to School Sizwe takes over Zak's school assignment; Martha tries to matchmake for Thuli.</desc>
-  </programme>
-  <programme start="20261206103000 -0600" stop="20261206110000 -0600" channel="swaagtv">
     <title>Music Revolution</title>
     <desc>Neyo Music artists share trade secrets and intimate moments from their professional careers.</desc>
   </programme>
-  <programme start="20261206110000 -0600" stop="20261206130000 -0600" channel="swaagtv">
-    <title>Desecration (2017)</title>
-    <desc>An extramarital affair threatens a man's perfect family when his free-spirited conquest wants more and is willing to go great lengths to achieve it.</desc>
+  <programme start="20261206100000 -0600" stop="20261206120000 -0600" channel="swaagtv">
+    <title>Hidden Orchard Mysteries: The Case of the Air B &amp; B Robbery (2020)</title>
+    <desc>Two teenage girls become amateur detectives in their small town of Hidden Orchard, when a new Air B &amp; B in their neighborhood gets robbed.</desc>
   </programme>
-  <programme start="20261206130000 -0600" stop="20261206150000 -0600" channel="swaagtv">
-    <title>Turning Point (2024)</title>
-    <desc>Trey navigates the hardships of urban life in Washington, D.C. His vulnerability exposes him to the harsh realities of life. Yet, it is his unwavering faith in God that propels him to triumph over obstacles.</desc>
+  <programme start="20261206120000 -0600" stop="20261206123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261206150000 -0600" stop="20261206170000 -0600" channel="swaagtv">
-    <title>Another Christmas (2022)</title>
-    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
+  <programme start="20261206123000 -0600" stop="20261206130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261206170000 -0600" stop="20261206180000 -0600" channel="swaagtv">
-    <title>The Smart Money Woman</title>
-    <desc>Episode 6 After a death in the family, Ladun grieves while adapting to a new lifestyle; Zuri gets a lesson in finance and love; Tami's past choices haunt her.</desc>
+  <programme start="20261206130000 -0600" stop="20261206133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261206180000 -0600" stop="20261206183000 -0600" channel="swaagtv">
+  <programme start="20261206133000 -0600" stop="20261206140000 -0600" channel="swaagtv">
+    <title>Tomorrow's World Living Church of God</title>
+  </programme>
+  <programme start="20261206140000 -0600" stop="20261206143000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Harlem Renaissance -- Part 1</desc>
+  </programme>
+  <programme start="20261206143000 -0600" stop="20261206150000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261206150000 -0600" stop="20261206153000 -0600" channel="swaagtv">
+    <title>Real Health</title>
+  </programme>
+  <programme start="20261206153000 -0600" stop="20261206160000 -0600" channel="swaagtv">
+    <title>Mind Matters</title>
+    <desc>Family Trauma</desc>
+  </programme>
+  <programme start="20261206160000 -0600" stop="20261206163000 -0600" channel="swaagtv">
     <title>Black Tax</title>
     <desc>Back to School Sizwe takes over Zak's school assignment; Martha tries to matchmake for Thuli.</desc>
   </programme>
-  <programme start="20261206183000 -0600" stop="20261206210000 -0600" channel="swaagtv">
-    <title>Behind the Veil (2023)</title>
-    <desc>To the community, Stacey and Darrel are models of hope, success and strength. Behind closed doors, addiction and betrayal are ripping them apart.</desc>
+  <programme start="20261206163000 -0600" stop="20261206170000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Neyo Music artists share trade secrets and intimate moments from their professional careers.</desc>
   </programme>
-  <programme start="20261206210000 -0600" stop="20261206230000 -0600" channel="swaagtv">
+  <programme start="20261206170000 -0600" stop="20261206190000 -0600" channel="swaagtv">
     <title>Desecration (2017)</title>
     <desc>An extramarital affair threatens a man's perfect family when his free-spirited conquest wants more and is willing to go great lengths to achieve it.</desc>
   </programme>
-  <programme start="20261206230000 -0600" stop="20261206233000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261206190000 -0600" stop="20261206210000 -0600" channel="swaagtv">
+    <title>Turning Point (2024)</title>
+    <desc>Trey navigates the hardships of urban life in Washington, D.C. His vulnerability exposes him to the harsh realities of life. Yet, it is his unwavering faith in God that propels him to triumph over obstacles.</desc>
   </programme>
-  <programme start="20261206233000 -0600" stop="20261207000000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261206210000 -0600" stop="20261206230000 -0600" channel="swaagtv">
+    <title>Another Christmas (2022)</title>
+    <desc>Kelly Brooks has given up on finding love during the holiday season until her childhood friend returns home for Christmas to win her heart.</desc>
+  </programme>
+  <programme start="20261206230000 -0600" stop="20261207000000 -0600" channel="swaagtv">
+    <title>The Smart Money Woman</title>
+    <desc>Episode 6 After a death in the family, Ladun grieves while adapting to a new lifestyle; Zuri gets a lesson in finance and love; Tami's past choices haunt her.</desc>
   </programme>
   <programme start="20261207000000 -0600" stop="20261207003000 -0600" channel="swaagtv">
+    <title>Black Tax</title>
+    <desc>Back to School Sizwe takes over Zak's school assignment; Martha tries to matchmake for Thuli.</desc>
+  </programme>
+  <programme start="20261207003000 -0600" stop="20261207030000 -0600" channel="swaagtv">
+    <title>Behind the Veil (2023)</title>
+    <desc>To the community, Stacey and Darrel are models of hope, success and strength. Behind closed doors, addiction and betrayal are ripping them apart.</desc>
+  </programme>
+  <programme start="20261207030000 -0600" stop="20261207050000 -0600" channel="swaagtv">
+    <title>Desecration (2017)</title>
+    <desc>An extramarital affair threatens a man's perfect family when his free-spirited conquest wants more and is willing to go great lengths to achieve it.</desc>
+  </programme>
+  <programme start="20261207050000 -0600" stop="20261207053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261207003000 -0600" stop="20261207010000 -0600" channel="swaagtv">
+  <programme start="20261207053000 -0600" stop="20261207060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261207010000 -0600" stop="20261207030000 -0600" channel="swaagtv">
-    <title>Gingersnap Christmas (2024)</title>
-    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
-  </programme>
-  <programme start="20261207030000 -0600" stop="20261207033000 -0600" channel="swaagtv">
-    <title>Hush</title>
-    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
-  </programme>
-  <programme start="20261207033000 -0600" stop="20261207040000 -0600" channel="swaagtv">
-    <title>The Olive</title>
-    <desc>Family Is Everything Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
-  </programme>
-  <programme start="20261207040000 -0600" stop="20261207060000 -0600" channel="swaagtv">
-    <title>Sepia Cinderella (1947)</title>
-    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
   </programme>
   <programme start="20261207060000 -0600" stop="20261207063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -320,89 +232,89 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261207070000 -0600" stop="20261207073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261207073000 -0600" stop="20261207080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261207080000 -0600" stop="20261207100000 -0600" channel="swaagtv">
+  <programme start="20261207070000 -0600" stop="20261207090000 -0600" channel="swaagtv">
     <title>Gingersnap Christmas (2024)</title>
     <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
   </programme>
-  <programme start="20261207100000 -0600" stop="20261207103000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  <programme start="20261207090000 -0600" stop="20261207093000 -0600" channel="swaagtv">
+    <title>Hush</title>
+    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
   </programme>
-  <programme start="20261207103000 -0600" stop="20261207110000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  <programme start="20261207093000 -0600" stop="20261207100000 -0600" channel="swaagtv">
+    <title>The Olive</title>
+    <desc>Family Is Everything Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
   </programme>
-  <programme start="20261207110000 -0600" stop="20261207130000 -0600" channel="swaagtv">
-    <title>Troubled Waters (2012)</title>
-    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
-  </programme>
-  <programme start="20261207130000 -0600" stop="20261207150000 -0600" channel="swaagtv">
-    <title>When it Comes Around (2018)</title>
-    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
-  </programme>
-  <programme start="20261207150000 -0600" stop="20261207170000 -0600" channel="swaagtv">
+  <programme start="20261207100000 -0600" stop="20261207120000 -0600" channel="swaagtv">
     <title>Sepia Cinderella (1947)</title>
     <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
   </programme>
-  <programme start="20261207170000 -0600" stop="20261207173000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261207173000 -0600" stop="20261207180000 -0600" channel="swaagtv">
-    <title>Visa on Arrival</title>
-    <desc>Can't Be Bought Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
-  </programme>
-  <programme start="20261207180000 -0600" stop="20261207190000 -0600" channel="swaagtv">
-    <title>The Smart Money Woman</title>
-    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
-  </programme>
-  <programme start="20261207190000 -0600" stop="20261207210000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
-  </programme>
-  <programme start="20261207210000 -0600" stop="20261207230000 -0600" channel="swaagtv">
-    <title>Strong Hold (2024)</title>
-    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
-  </programme>
-  <programme start="20261207230000 -0600" stop="20261207233000 -0600" channel="swaagtv">
+  <programme start="20261207120000 -0600" stop="20261207123000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261207233000 -0600" stop="20261208000000 -0600" channel="swaagtv">
+  <programme start="20261207123000 -0600" stop="20261207130000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208000000 -0600" stop="20261208003000 -0600" channel="swaagtv">
+  <programme start="20261207130000 -0600" stop="20261207133000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208003000 -0600" stop="20261208010000 -0600" channel="swaagtv">
+  <programme start="20261207133000 -0600" stop="20261207140000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208010000 -0600" stop="20261208030000 -0600" channel="swaagtv">
-    <title>Troubled Waters (2012)</title>
-    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
+  <programme start="20261207140000 -0600" stop="20261207160000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
   </programme>
-  <programme start="20261208030000 -0600" stop="20261208033000 -0600" channel="swaagtv">
+  <programme start="20261207160000 -0600" stop="20261207163000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261207163000 -0600" stop="20261207170000 -0600" channel="swaagtv">
     <title>Kasi Car Culture</title>
     <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
   </programme>
-  <programme start="20261208033000 -0600" stop="20261208040000 -0600" channel="swaagtv">
-    <title>DreamCars</title>
-    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
+  <programme start="20261207170000 -0600" stop="20261207190000 -0600" channel="swaagtv">
+    <title>Troubled Waters (2012)</title>
+    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261208040000 -0600" stop="20261208060000 -0600" channel="swaagtv">
+  <programme start="20261207190000 -0600" stop="20261207210000 -0600" channel="swaagtv">
     <title>When it Comes Around (2018)</title>
     <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
+  </programme>
+  <programme start="20261207210000 -0600" stop="20261207230000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
+  </programme>
+  <programme start="20261207230000 -0600" stop="20261207233000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261207233000 -0600" stop="20261208000000 -0600" channel="swaagtv">
+    <title>Visa on Arrival</title>
+    <desc>Can't Be Bought Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
+  </programme>
+  <programme start="20261208000000 -0600" stop="20261208010000 -0600" channel="swaagtv">
+    <title>The Smart Money Woman</title>
+    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
+  </programme>
+  <programme start="20261208010000 -0600" stop="20261208030000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  </programme>
+  <programme start="20261208030000 -0600" stop="20261208050000 -0600" channel="swaagtv">
+    <title>Strong Hold (2024)</title>
+    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
+  </programme>
+  <programme start="20261208050000 -0600" stop="20261208053000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261208053000 -0600" stop="20261208060000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
   <programme start="20261208060000 -0600" stop="20261208063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -412,89 +324,93 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208070000 -0600" stop="20261208073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261208070000 -0600" stop="20261208090000 -0600" channel="swaagtv">
+    <title>Troubled Waters (2012)</title>
+    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261208073000 -0600" stop="20261208080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208100000 -0600" channel="swaagtv">
-    <title>Strong Hold (2024)</title>
-    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208103000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261208103000 -0600" stop="20261208130000 -0600" channel="swaagtv">
-    <title>Forbidden Fruits (2006)</title>
-    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208150000 -0600" channel="swaagtv">
-    <title>Gingersnap Christmas (2024)</title>
-    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
-  </programme>
-  <programme start="20261208150000 -0600" stop="20261208170000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
-  </programme>
-  <programme start="20261208170000 -0600" stop="20261208173000 -0600" channel="swaagtv">
-    <title>Real Health</title>
-    <desc>Curing Addictions Explores holistic health solutions that lead to a physically, emotionally and mentally healthier body, mind and soul.</desc>
-  </programme>
-  <programme start="20261208173000 -0600" stop="20261208180000 -0600" channel="swaagtv">
-    <title>Mind Matters</title>
-    <desc>Schizophrenia</desc>
-  </programme>
-  <programme start="20261208180000 -0600" stop="20261208183000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
-  </programme>
-  <programme start="20261208183000 -0600" stop="20261208190000 -0600" channel="swaagtv">
-    <title>The Olive</title>
-    <desc>Family Is Everything Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
-  </programme>
-  <programme start="20261208190000 -0600" stop="20261208213000 -0600" channel="swaagtv">
-    <title>The Gift of Christmas (2020)</title>
-    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
-  </programme>
-  <programme start="20261208213000 -0600" stop="20261208223000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
-  </programme>
-  <programme start="20261208223000 -0600" stop="20261208230000 -0600" channel="swaagtv">
+  <programme start="20261208090000 -0600" stop="20261208093000 -0600" channel="swaagtv">
     <title>Kasi Car Culture</title>
     <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
   </programme>
-  <programme start="20261208230000 -0600" stop="20261208233000 -0600" channel="swaagtv">
+  <programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="swaagtv">
+    <title>DreamCars</title>
+    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
+  </programme>
+  <programme start="20261208100000 -0600" stop="20261208120000 -0600" channel="swaagtv">
+    <title>When it Comes Around (2018)</title>
+    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
+  </programme>
+  <programme start="20261208120000 -0600" stop="20261208123000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208233000 -0600" stop="20261209000000 -0600" channel="swaagtv">
+  <programme start="20261208123000 -0600" stop="20261208130000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261209000000 -0600" stop="20261209003000 -0600" channel="swaagtv">
+  <programme start="20261208130000 -0600" stop="20261208133000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="swaagtv">
+  <programme start="20261208133000 -0600" stop="20261208140000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261209010000 -0600" stop="20261209020000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
-  </programme>
-  <programme start="20261209020000 -0600" stop="20261209040000 -0600" channel="swaagtv">
+  <programme start="20261208140000 -0600" stop="20261208160000 -0600" channel="swaagtv">
     <title>Strong Hold (2024)</title>
     <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
   </programme>
-  <programme start="20261209040000 -0600" stop="20261209060000 -0600" channel="swaagtv">
+  <programme start="20261208160000 -0600" stop="20261208163000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261208163000 -0600" stop="20261208190000 -0600" channel="swaagtv">
+    <title>Forbidden Fruits (2006)</title>
+    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
+  </programme>
+  <programme start="20261208190000 -0600" stop="20261208210000 -0600" channel="swaagtv">
     <title>Gingersnap Christmas (2024)</title>
     <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  </programme>
+  <programme start="20261208210000 -0600" stop="20261208230000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  </programme>
+  <programme start="20261208230000 -0600" stop="20261208233000 -0600" channel="swaagtv">
+    <title>Real Health</title>
+    <desc>Curing Addictions Explores holistic health solutions that lead to a physically, emotionally and mentally healthier body, mind and soul.</desc>
+  </programme>
+  <programme start="20261208233000 -0600" stop="20261209000000 -0600" channel="swaagtv">
+    <title>Mind Matters</title>
+    <desc>Schizophrenia</desc>
+  </programme>
+  <programme start="20261209000000 -0600" stop="20261209003000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
+  </programme>
+  <programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="swaagtv">
+    <title>The Olive</title>
+    <desc>Family Is Everything Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
+  </programme>
+  <programme start="20261209010000 -0600" stop="20261209033000 -0600" channel="swaagtv">
+    <title>The Gift of Christmas (2020)</title>
+    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
+  </programme>
+  <programme start="20261209033000 -0600" stop="20261209043000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
+  </programme>
+  <programme start="20261209043000 -0600" stop="20261209050000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261209050000 -0600" stop="20261209053000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261209053000 -0600" stop="20261209060000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
   <programme start="20261209060000 -0600" stop="20261209063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -504,85 +420,85 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261209070000 -0600" stop="20261209073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261209073000 -0600" stop="20261209080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261209070000 -0600" stop="20261209080000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
   </programme>
   <programme start="20261209080000 -0600" stop="20261209100000 -0600" channel="swaagtv">
+    <title>Strong Hold (2024)</title>
+    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
+  </programme>
+  <programme start="20261209100000 -0600" stop="20261209120000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  </programme>
+  <programme start="20261209120000 -0600" stop="20261209123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261209123000 -0600" stop="20261209130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261209130000 -0600" stop="20261209133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261209133000 -0600" stop="20261209140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261209140000 -0600" stop="20261209160000 -0600" channel="swaagtv">
     <title>One Day of Freedom (2016)</title>
     <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
   </programme>
-  <programme start="20261209100000 -0600" stop="20261209103000 -0600" channel="swaagtv">
+  <programme start="20261209160000 -0600" stop="20261209163000 -0600" channel="swaagtv">
     <title>Black American Experience</title>
     <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
   </programme>
-  <programme start="20261209103000 -0600" stop="20261209123000 -0600" channel="swaagtv">
+  <programme start="20261209163000 -0600" stop="20261209183000 -0600" channel="swaagtv">
     <title>Sepia Cinderella (1947)</title>
     <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
   </programme>
-  <programme start="20261209123000 -0600" stop="20261209143000 -0600" channel="swaagtv">
+  <programme start="20261209183000 -0600" stop="20261209203000 -0600" channel="swaagtv">
     <title>Troubled Waters (2012)</title>
     <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261209143000 -0600" stop="20261209170000 -0600" channel="swaagtv">
+  <programme start="20261209203000 -0600" stop="20261209230000 -0600" channel="swaagtv">
     <title>Forbidden Fruits (2006)</title>
     <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
   </programme>
-  <programme start="20261209170000 -0600" stop="20261209173000 -0600" channel="swaagtv">
+  <programme start="20261209230000 -0600" stop="20261209233000 -0600" channel="swaagtv">
     <title>DreamCars</title>
     <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
   </programme>
-  <programme start="20261209173000 -0600" stop="20261209180000 -0600" channel="swaagtv">
+  <programme start="20261209233000 -0600" stop="20261210000000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261209180000 -0600" stop="20261209183000 -0600" channel="swaagtv">
+  <programme start="20261210000000 -0600" stop="20261210003000 -0600" channel="swaagtv">
     <title>Kasi Car Culture</title>
     <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
   </programme>
-  <programme start="20261209183000 -0600" stop="20261209190000 -0600" channel="swaagtv">
+  <programme start="20261210003000 -0600" stop="20261210010000 -0600" channel="swaagtv">
     <title>Black Tax</title>
     <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
   </programme>
-  <programme start="20261209190000 -0600" stop="20261209210000 -0600" channel="swaagtv">
+  <programme start="20261210010000 -0600" stop="20261210030000 -0600" channel="swaagtv">
     <title>Lucy Shimmers and the Prince of Peace (2020)</title>
     <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
   </programme>
-  <programme start="20261209210000 -0600" stop="20261209230000 -0600" channel="swaagtv">
+  <programme start="20261210030000 -0600" stop="20261210050000 -0600" channel="swaagtv">
     <title>Troubled Waters (2012)</title>
     <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261209230000 -0600" stop="20261209233000 -0600" channel="swaagtv">
+  <programme start="20261210050000 -0600" stop="20261210053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261209233000 -0600" stop="20261210000000 -0600" channel="swaagtv">
+  <programme start="20261210053000 -0600" stop="20261210060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261210000000 -0600" stop="20261210003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261210003000 -0600" stop="20261210010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261210010000 -0600" stop="20261210033000 -0600" channel="swaagtv">
-    <title>The Gift of Christmas (2020)</title>
-    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
-  </programme>
-  <programme start="20261210033000 -0600" stop="20261210040000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261210040000 -0600" stop="20261210060000 -0600" channel="swaagtv">
-    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
-    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
   </programme>
   <programme start="20261210060000 -0600" stop="20261210063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -592,93 +508,89 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261210073000 -0600" stop="20261210080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261210080000 -0600" stop="20261210100000 -0600" channel="swaagtv">
-    <title>Sepia Cinderella (1947)</title>
-    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
-  </programme>
-  <programme start="20261210100000 -0600" stop="20261210103000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261210103000 -0600" stop="20261210130000 -0600" channel="swaagtv">
+  <programme start="20261210070000 -0600" stop="20261210093000 -0600" channel="swaagtv">
     <title>The Gift of Christmas (2020)</title>
     <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
   </programme>
-  <programme start="20261210130000 -0600" stop="20261210150000 -0600" channel="swaagtv">
+  <programme start="20261210093000 -0600" stop="20261210100000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261210100000 -0600" stop="20261210120000 -0600" channel="swaagtv">
+    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
+    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  </programme>
+  <programme start="20261210120000 -0600" stop="20261210123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261210123000 -0600" stop="20261210130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261210130000 -0600" stop="20261210133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261210133000 -0600" stop="20261210140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261210140000 -0600" stop="20261210160000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
+  </programme>
+  <programme start="20261210160000 -0600" stop="20261210163000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261210163000 -0600" stop="20261210190000 -0600" channel="swaagtv">
+    <title>The Gift of Christmas (2020)</title>
+    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
+  </programme>
+  <programme start="20261210190000 -0600" stop="20261210210000 -0600" channel="swaagtv">
     <title>One Day of Freedom (2016)</title>
     <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
   </programme>
-  <programme start="20261210150000 -0600" stop="20261210170000 -0600" channel="swaagtv">
+  <programme start="20261210210000 -0600" stop="20261210230000 -0600" channel="swaagtv">
     <title>Gingersnap Christmas (2024)</title>
     <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
   </programme>
-  <programme start="20261210170000 -0600" stop="20261210173000 -0600" channel="swaagtv">
+  <programme start="20261210230000 -0600" stop="20261210233000 -0600" channel="swaagtv">
     <title>Finest Homes</title>
     <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
   </programme>
-  <programme start="20261210173000 -0600" stop="20261210180000 -0600" channel="swaagtv">
+  <programme start="20261210233000 -0600" stop="20261211000000 -0600" channel="swaagtv">
     <title>Black American Experience</title>
     <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
   </programme>
-  <programme start="20261210180000 -0600" stop="20261210183000 -0600" channel="swaagtv">
+  <programme start="20261211000000 -0600" stop="20261211003000 -0600" channel="swaagtv">
     <title>Hush</title>
     <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
   </programme>
-  <programme start="20261210183000 -0600" stop="20261210190000 -0600" channel="swaagtv">
+  <programme start="20261211003000 -0600" stop="20261211010000 -0600" channel="swaagtv">
     <title>The Wild</title>
     <desc>Set in the landscape of a five-star game lodge, this soap opera focuses on three families with financial and rooted connections to the land. Add the intrigue of rival family interests in the competitive safari industry and a classic drama unfolds.</desc>
   </programme>
-  <programme start="20261210190000 -0600" stop="20261210213000 -0600" channel="swaagtv">
+  <programme start="20261211010000 -0600" stop="20261211033000 -0600" channel="swaagtv">
     <title>Forbidden Fruits (2006)</title>
     <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
   </programme>
-  <programme start="20261210213000 -0600" stop="20261210223000 -0600" channel="swaagtv">
+  <programme start="20261211033000 -0600" stop="20261211043000 -0600" channel="swaagtv">
     <title>The Smart Money Woman</title>
     <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
   </programme>
-  <programme start="20261210223000 -0600" stop="20261210230000 -0600" channel="swaagtv">
+  <programme start="20261211043000 -0600" stop="20261211050000 -0600" channel="swaagtv">
     <title>DreamCars</title>
     <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
   </programme>
-  <programme start="20261210230000 -0600" stop="20261210233000 -0600" channel="swaagtv">
+  <programme start="20261211050000 -0600" stop="20261211053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261210233000 -0600" stop="20261211000000 -0600" channel="swaagtv">
+  <programme start="20261211053000 -0600" stop="20261211060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211000000 -0600" stop="20261211003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211003000 -0600" stop="20261211010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211010000 -0600" stop="20261211030000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
-  </programme>
-  <programme start="20261211030000 -0600" stop="20261211033000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
-  </programme>
-  <programme start="20261211033000 -0600" stop="20261211040000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
-  </programme>
-  <programme start="20261211040000 -0600" stop="20261211060000 -0600" channel="swaagtv">
-    <title>Troubled Waters (2012)</title>
-    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
   <programme start="20261211060000 -0600" stop="20261211063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -688,85 +600,89 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261211070000 -0600" stop="20261211073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211073000 -0600" stop="20261211080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211080000 -0600" stop="20261211100000 -0600" channel="swaagtv">
-    <title>When it Comes Around (2018)</title>
-    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
-  </programme>
-  <programme start="20261211100000 -0600" stop="20261211103000 -0600" channel="swaagtv">
-    <title>Black Tax</title>
-    <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
-  </programme>
-  <programme start="20261211103000 -0600" stop="20261211110000 -0600" channel="swaagtv">
-    <title>Finest Homes</title>
-    <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
-  </programme>
-  <programme start="20261211110000 -0600" stop="20261211130000 -0600" channel="swaagtv">
+  <programme start="20261211070000 -0600" stop="20261211090000 -0600" channel="swaagtv">
     <title>One Day of Freedom (2016)</title>
     <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
   </programme>
-  <programme start="20261211130000 -0600" stop="20261211150000 -0600" channel="swaagtv">
-    <title>Sepia Cinderella (1947)</title>
-    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
-  </programme>
-  <programme start="20261211150000 -0600" stop="20261211170000 -0600" channel="swaagtv">
-    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
-    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
-  </programme>
-  <programme start="20261211170000 -0600" stop="20261211173000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261211173000 -0600" stop="20261211180000 -0600" channel="swaagtv">
+  <programme start="20261211090000 -0600" stop="20261211093000 -0600" channel="swaagtv">
     <title>Music Revolution</title>
     <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
   </programme>
-  <programme start="20261211180000 -0600" stop="20261211190000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
+  <programme start="20261211093000 -0600" stop="20261211100000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
   </programme>
-  <programme start="20261211190000 -0600" stop="20261211210000 -0600" channel="swaagtv">
-    <title>Gingersnap Christmas (2024)</title>
-    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  <programme start="20261211100000 -0600" stop="20261211120000 -0600" channel="swaagtv">
+    <title>Troubled Waters (2012)</title>
+    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
   </programme>
-  <programme start="20261211210000 -0600" stop="20261211230000 -0600" channel="swaagtv">
+  <programme start="20261211120000 -0600" stop="20261211123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261211123000 -0600" stop="20261211130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261211130000 -0600" stop="20261211133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261211133000 -0600" stop="20261211140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261211140000 -0600" stop="20261211160000 -0600" channel="swaagtv">
     <title>When it Comes Around (2018)</title>
     <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
   </programme>
+  <programme start="20261211160000 -0600" stop="20261211163000 -0600" channel="swaagtv">
+    <title>Black Tax</title>
+    <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
+  </programme>
+  <programme start="20261211163000 -0600" stop="20261211170000 -0600" channel="swaagtv">
+    <title>Finest Homes</title>
+    <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
+  </programme>
+  <programme start="20261211170000 -0600" stop="20261211190000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211210000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
+  </programme>
+  <programme start="20261211210000 -0600" stop="20261211230000 -0600" channel="swaagtv">
+    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
+    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  </programme>
   <programme start="20261211230000 -0600" stop="20261211233000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261211233000 -0600" stop="20261212000000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261212000000 -0600" stop="20261212003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261212003000 -0600" stop="20261212010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261212010000 -0600" stop="20261212033000 -0600" channel="swaagtv">
-    <title>Forbidden Fruits (2006)</title>
-    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
-  </programme>
-  <programme start="20261212033000 -0600" stop="20261212040000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261212040000 -0600" stop="20261212060000 -0600" channel="swaagtv">
-    <title>Sepia Cinderella (1947)</title>
-    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
+  <programme start="20261211233000 -0600" stop="20261212000000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261212000000 -0600" stop="20261212010000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
+  </programme>
+  <programme start="20261212010000 -0600" stop="20261212030000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  </programme>
+  <programme start="20261212030000 -0600" stop="20261212050000 -0600" channel="swaagtv">
+    <title>When it Comes Around (2018)</title>
+    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
+  </programme>
+  <programme start="20261212050000 -0600" stop="20261212053000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212053000 -0600" stop="20261212060000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
   <programme start="20261212060000 -0600" stop="20261212063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -776,97 +692,93 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261212070000 -0600" stop="20261212073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261212073000 -0600" stop="20261212080000 -0600" channel="swaagtv">
-    <title>Wonderama</title>
-    <desc>Games, celebrities, music, prizes and an interactive studio audience make for a fun family show.</desc>
-  </programme>
-  <programme start="20261212080000 -0600" stop="20261212083000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261212083000 -0600" stop="20261212090000 -0600" channel="swaagtv">
-    <title>DreamCars</title>
-    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
-  </programme>
-  <programme start="20261212090000 -0600" stop="20261212093000 -0600" channel="swaagtv">
-    <title>Finest Homes</title>
-    <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
+  <programme start="20261212070000 -0600" stop="20261212093000 -0600" channel="swaagtv">
+    <title>Forbidden Fruits (2006)</title>
+    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
   </programme>
   <programme start="20261212093000 -0600" stop="20261212100000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
-  </programme>
-  <programme start="20261212100000 -0600" stop="20261212103000 -0600" channel="swaagtv">
-    <title>Visa on Arrival</title>
-    <desc>Can't Be Bought Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
-  </programme>
-  <programme start="20261212103000 -0600" stop="20261212110000 -0600" channel="swaagtv">
-    <title>Hush</title>
-    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
-  </programme>
-  <programme start="20261212110000 -0600" stop="20261212130000 -0600" channel="swaagtv">
-    <title>Strong Hold (2024)</title>
-    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
-  </programme>
-  <programme start="20261212130000 -0600" stop="20261212150000 -0600" channel="swaagtv">
-    <title>Troubled Waters (2012)</title>
-    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
-  </programme>
-  <programme start="20261212150000 -0600" stop="20261212170000 -0600" channel="swaagtv">
-    <title>When it Comes Around (2018)</title>
-    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
-  </programme>
-  <programme start="20261212170000 -0600" stop="20261212180000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
-  </programme>
-  <programme start="20261212180000 -0600" stop="20261212183000 -0600" channel="swaagtv">
-    <title>The Wild</title>
-    <desc>Set in the landscape of a five-star game lodge, this soap opera focuses on three families with financial and rooted connections to the land. Add the intrigue of rival family interests in the competitive safari industry and a classic drama unfolds.</desc>
-  </programme>
-  <programme start="20261212183000 -0600" stop="20261212210000 -0600" channel="swaagtv">
-    <title>The Gift of Christmas (2020)</title>
-    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
-  </programme>
-  <programme start="20261212210000 -0600" stop="20261212230000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
-  </programme>
-  <programme start="20261212230000 -0600" stop="20261212233000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261212233000 -0600" stop="20261213000000 -0600" channel="swaagtv">
-    <title>DreamCars</title>
-    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
-  </programme>
-  <programme start="20261213000000 -0600" stop="20261213003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261213003000 -0600" stop="20261213010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261213010000 -0600" stop="20261213030000 -0600" channel="swaagtv">
-    <title>Sepia Cinderella (1947)</title>
-    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
-  </programme>
-  <programme start="20261213030000 -0600" stop="20261213033000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261213033000 -0600" stop="20261213040000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  <programme start="20261212100000 -0600" stop="20261212120000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
   </programme>
-  <programme start="20261213040000 -0600" stop="20261213060000 -0600" channel="swaagtv">
+  <programme start="20261212120000 -0600" stop="20261212123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212123000 -0600" stop="20261212130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212130000 -0600" stop="20261212133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261212133000 -0600" stop="20261212140000 -0600" channel="swaagtv">
+    <title>Wonderama</title>
+    <desc>Games, celebrities, music, prizes and an interactive studio audience make for a fun family show.</desc>
+  </programme>
+  <programme start="20261212140000 -0600" stop="20261212143000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261212143000 -0600" stop="20261212150000 -0600" channel="swaagtv">
+    <title>DreamCars</title>
+    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
+  </programme>
+  <programme start="20261212150000 -0600" stop="20261212153000 -0600" channel="swaagtv">
+    <title>Finest Homes</title>
+    <desc>A look at a Hamptons inspired home in the heart of Johannesburg; architect Herman Taljaard, as well as interior designer Heather Boting, chat about how they created this Hamptons style home.</desc>
+  </programme>
+  <programme start="20261212153000 -0600" stop="20261212160000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
+  </programme>
+  <programme start="20261212160000 -0600" stop="20261212163000 -0600" channel="swaagtv">
+    <title>Visa on Arrival</title>
+    <desc>Can't Be Bought Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
+  </programme>
+  <programme start="20261212163000 -0600" stop="20261212170000 -0600" channel="swaagtv">
+    <title>Hush</title>
+    <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
+  </programme>
+  <programme start="20261212170000 -0600" stop="20261212190000 -0600" channel="swaagtv">
     <title>Strong Hold (2024)</title>
     <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
+  </programme>
+  <programme start="20261212190000 -0600" stop="20261212210000 -0600" channel="swaagtv">
+    <title>Troubled Waters (2012)</title>
+    <desc>Comedian Ron Waters returns from a self-imposed exile to make commentary on the world.</desc>
+  </programme>
+  <programme start="20261212210000 -0600" stop="20261212230000 -0600" channel="swaagtv">
+    <title>When it Comes Around (2018)</title>
+    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
+  </programme>
+  <programme start="20261212230000 -0600" stop="20261213000000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
+  </programme>
+  <programme start="20261213000000 -0600" stop="20261213003000 -0600" channel="swaagtv">
+    <title>The Wild</title>
+    <desc>Set in the landscape of a five-star game lodge, this soap opera focuses on three families with financial and rooted connections to the land. Add the intrigue of rival family interests in the competitive safari industry and a classic drama unfolds.</desc>
+  </programme>
+  <programme start="20261213003000 -0600" stop="20261213030000 -0600" channel="swaagtv">
+    <title>The Gift of Christmas (2020)</title>
+    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
+  </programme>
+  <programme start="20261213030000 -0600" stop="20261213050000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  </programme>
+  <programme start="20261213050000 -0600" stop="20261213053000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261213053000 -0600" stop="20261213060000 -0600" channel="swaagtv">
+    <title>DreamCars</title>
+    <desc>German Limousines The Mercedes S-Class, the BMW 7-series, or the Audi A8; Limousines 'Made in Germany' are famous for their perfection and prestige and are considered as a status symbol.</desc>
   </programme>
   <programme start="20261213060000 -0600" stop="20261213063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -876,72 +788,156 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261213070000 -0600" stop="20261213073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261213070000 -0600" stop="20261213090000 -0600" channel="swaagtv">
+    <title>Sepia Cinderella (1947)</title>
+    <desc>A struggling songwriter (Billy Daniels) abandons his girlfriend (Sheila Guyse) for a flashy woman (Tondeleyo) after landing a hit.</desc>
   </programme>
-  <programme start="20261213073000 -0600" stop="20261213080000 -0600" channel="swaagtv">
-    <title>Tomorrow's World Living Church of God</title>
-  </programme>
-  <programme start="20261213080000 -0600" stop="20261213083000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
-  </programme>
-  <programme start="20261213083000 -0600" stop="20261213090000 -0600" channel="swaagtv">
+  <programme start="20261213090000 -0600" stop="20261213093000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261213090000 -0600" stop="20261213093000 -0600" channel="swaagtv">
-    <title>Real Health</title>
-    <desc>Curing Addictions Explores holistic health solutions that lead to a physically, emotionally and mentally healthier body, mind and soul.</desc>
-  </programme>
   <programme start="20261213093000 -0600" stop="20261213100000 -0600" channel="swaagtv">
-    <title>Mind Matters</title>
-    <desc>Schizophrenia</desc>
-  </programme>
-  <programme start="20261213100000 -0600" stop="20261213103000 -0600" channel="swaagtv">
-    <title>Black Tax</title>
-    <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
-  </programme>
-  <programme start="20261213103000 -0600" stop="20261213110000 -0600" channel="swaagtv">
     <title>Music Revolution</title>
     <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
   </programme>
-  <programme start="20261213110000 -0600" stop="20261213130000 -0600" channel="swaagtv">
-    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
-    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  <programme start="20261213100000 -0600" stop="20261213120000 -0600" channel="swaagtv">
+    <title>Strong Hold (2024)</title>
+    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
   </programme>
-  <programme start="20261213130000 -0600" stop="20261213150000 -0600" channel="swaagtv">
-    <title>Gingersnap Christmas (2024)</title>
-    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  <programme start="20261213120000 -0600" stop="20261213123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261213150000 -0600" stop="20261213170000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  <programme start="20261213123000 -0600" stop="20261213130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261213170000 -0600" stop="20261213180000 -0600" channel="swaagtv">
-    <title>The Smart Money Woman</title>
-    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
+  <programme start="20261213130000 -0600" stop="20261213133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261213180000 -0600" stop="20261213183000 -0600" channel="swaagtv">
+  <programme start="20261213133000 -0600" stop="20261213140000 -0600" channel="swaagtv">
+    <title>Tomorrow's World Living Church of God</title>
+  </programme>
+  <programme start="20261213140000 -0600" stop="20261213143000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
+  </programme>
+  <programme start="20261213143000 -0600" stop="20261213150000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261213150000 -0600" stop="20261213153000 -0600" channel="swaagtv">
+    <title>Real Health</title>
+    <desc>Curing Addictions Explores holistic health solutions that lead to a physically, emotionally and mentally healthier body, mind and soul.</desc>
+  </programme>
+  <programme start="20261213153000 -0600" stop="20261213160000 -0600" channel="swaagtv">
+    <title>Mind Matters</title>
+    <desc>Schizophrenia</desc>
+  </programme>
+  <programme start="20261213160000 -0600" stop="20261213163000 -0600" channel="swaagtv">
     <title>Black Tax</title>
     <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
   </programme>
-  <programme start="20261213183000 -0600" stop="20261213210000 -0600" channel="swaagtv">
+  <programme start="20261213163000 -0600" stop="20261213170000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261213170000 -0600" stop="20261213190000 -0600" channel="swaagtv">
+    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
+    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  </programme>
+  <programme start="20261213190000 -0600" stop="20261213210000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
+  </programme>
+  <programme start="20261213210000 -0600" stop="20261213230000 -0600" channel="swaagtv">
+    <title>One Day of Freedom (2016)</title>
+    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
+  </programme>
+  <programme start="20261213230000 -0600" stop="20261214000000 -0600" channel="swaagtv">
+    <title>The Smart Money Woman</title>
+    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
+  </programme>
+  <programme start="20261214000000 -0600" stop="20261214003000 -0600" channel="swaagtv">
+    <title>Black Tax</title>
+    <desc>Night After Night Thuli hosts a 4-night vigil for a distant relative, managing confused James and the Buthelezis.</desc>
+  </programme>
+  <programme start="20261214003000 -0600" stop="20261214030000 -0600" channel="swaagtv">
     <title>Forbidden Fruits (2006)</title>
     <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
   </programme>
-  <programme start="20261213210000 -0600" stop="20261214210000 -0600" channel="swaagtv">
+  <programme start="20261214030000 -0600" stop="20261214120000 -0600" channel="swaagtv">
     <title>Lucy Shimmers and the Prince of Peace (2020)</title>
     <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
   </programme>
-  <programme start="20261214210000 -0600" stop="20261215040000 -0600" channel="swaagtv">
-    <title>Lucy Shimmers and the Prince of Peace (2020)</title>
-    <desc>Second chances blossom when a hardened criminal crosses paths with a precocious little girl during the holiday season.</desc>
+  <programme start="20261214120000 -0600" stop="20261214123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261215040000 -0600" stop="20261215060000 -0600" channel="swaagtv">
+  <programme start="20261214123000 -0600" stop="20261214130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261214130000 -0600" stop="20261214133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261214133000 -0600" stop="20261214140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261214140000 -0600" stop="20261214160000 -0600" channel="swaagtv">
+    <title>You, Me and Christmas Makes Three (2024)</title>
+    <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
+  </programme>
+  <programme start="20261214160000 -0600" stop="20261214163000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261214163000 -0600" stop="20261214170000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261214170000 -0600" stop="20261214190000 -0600" channel="swaagtv">
+    <title>The Thursday Night Club (2022)</title>
+    <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
+  </programme>
+  <programme start="20261214190000 -0600" stop="20261214210000 -0600" channel="swaagtv">
     <title>Christmas in Carolina (2020)</title>
     <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
+  </programme>
+  <programme start="20261214210000 -0600" stop="20261214230000 -0600" channel="swaagtv">
+    <title>A Beautiful Soul (2012)</title>
+    <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
+  </programme>
+  <programme start="20261214230000 -0600" stop="20261214233000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261214233000 -0600" stop="20261215000000 -0600" channel="swaagtv">
+    <title>Visa on Arrival</title>
+    <desc>I Must Go Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
+  </programme>
+  <programme start="20261215000000 -0600" stop="20261215010000 -0600" channel="swaagtv">
+    <title>The Smart Money Woman</title>
+    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
+  </programme>
+  <programme start="20261215010000 -0600" stop="20261215030000 -0600" channel="swaagtv">
+    <title>Ben &amp; Ara (2016)</title>
+    <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
+  </programme>
+  <programme start="20261215030000 -0600" stop="20261215050000 -0600" channel="swaagtv">
+    <title>The Black Emperor of Broadway (2020)</title>
+    <desc>Charles S. Gilpin becomes the first African American actor on Broadway when he lands the lead role in Eugene O'Neill's "The Emperor Jones."</desc>
+  </programme>
+  <programme start="20261215050000 -0600" stop="20261215053000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261215053000 -0600" stop="20261215060000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
   <programme start="20261215060000 -0600" stop="20261215063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -951,105 +947,92 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261215070000 -0600" stop="20261215073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261215073000 -0600" stop="20261215080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261215080000 -0600" stop="20261215100000 -0600" channel="swaagtv">
-    <title>You, Me and Christmas Makes Three (2024)</title>
-    <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
-  </programme>
-  <programme start="20261215100000 -0600" stop="20261215103000 -0600" channel="swaagtv">
-    <title>Music Revolution</title>
-    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
-  </programme>
-  <programme start="20261215103000 -0600" stop="20261215110000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261215110000 -0600" stop="20261215130000 -0600" channel="swaagtv">
+  <programme start="20261215070000 -0600" stop="20261215090000 -0600" channel="swaagtv">
     <title>The Thursday Night Club (2022)</title>
     <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
   </programme>
-  <programme start="20261215130000 -0600" stop="20261215150000 -0600" channel="swaagtv">
-    <title>Christmas in Carolina (2020)</title>
-    <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
-  </programme>
-  <programme start="20261215150000 -0600" stop="20261215170000 -0600" channel="swaagtv">
-    <title>A Beautiful Soul (2012)</title>
-    <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
-  </programme>
-  <programme start="20261215170000 -0600" stop="20261215173000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261215173000 -0600" stop="20261215180000 -0600" channel="swaagtv">
-    <title>Visa on Arrival</title>
-    <desc>I Must Go Four immigration officers with contrasting personalities decide the fates of visa applicants; religious fanatic Charity, bribe-taking Okoro, narcissist Francis and no-nonsense Hope.</desc>
-  </programme>
-  <programme start="20261215180000 -0600" stop="20261215183000 -0600" channel="swaagtv">
-    <title>The Smart Money Woman</title>
-    <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
-  </programme>
-  <programme start="20261215183000 -0600" stop="20261215190000 -0600" channel="swaagtv">
-    <title>The Olive</title>
-    <desc>Getting Uglier Love may or may not be enough for Adaora and David; Anayo finally meets the mystery man.</desc>
-  </programme>
-  <programme start="20261215190000 -0600" stop="20261215210000 -0600" channel="swaagtv">
-    <title>Ben &amp; Ara (2016)</title>
-    <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
-  </programme>
-  <programme start="20261215210000 -0600" stop="20261215213000 -0600" channel="swaagtv">
-    <title>The Black Emperor of Broadway (2020)</title>
-    <desc>Charles S. Gilpin becomes the first African American actor on Broadway when he lands the lead role in Eugene O'Neill's "The Emperor Jones."</desc>
-  </programme>
-  <programme start="20261215213000 -0600" stop="20261215223000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>The Inheritance One man's quest to build the next great South African oil empire.</desc>
-  </programme>
-  <programme start="20261215223000 -0600" stop="20261215230000 -0600" channel="swaagtv">
+  <programme start="20261215090000 -0600" stop="20261215093000 -0600" channel="swaagtv">
     <title>Kasi Car Culture</title>
     <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
   </programme>
-  <programme start="20261215230000 -0600" stop="20261215233000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261215233000 -0600" stop="20261216000000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261216000000 -0600" stop="20261216003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261216003000 -0600" stop="20261216010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261216010000 -0600" stop="20261216020000 -0600" channel="swaagtv">
-    <title>The Thursday Night Club (2022)</title>
-    <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
-  </programme>
-  <programme start="20261216020000 -0600" stop="20261216030000 -0600" channel="swaagtv">
-    <title>The Black Emperor of Broadway (2020)</title>
-    <desc>Charles S. Gilpin becomes the first African American actor on Broadway when he lands the lead role in Eugene O'Neill's "The Emperor Jones."</desc>
-  </programme>
-  <programme start="20261216030000 -0600" stop="20261216033000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261216033000 -0600" stop="20261216040000 -0600" channel="swaagtv">
+  <programme start="20261215093000 -0600" stop="20261215100000 -0600" channel="swaagtv">
     <title>DreamCars</title>
     <desc>German Convertibles Whether it is the Porsche 911 Cabriolet, the Audi R8 Spyder, or the Mercedes SLS AMG Roadster, German convertibles enjoy a world-wide reputation.</desc>
   </programme>
-  <programme start="20261216040000 -0600" stop="20261216060000 -0600" channel="swaagtv">
+  <programme start="20261215100000 -0600" stop="20261215120000 -0600" channel="swaagtv">
     <title>Christmas in Carolina (2020)</title>
     <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
+  </programme>
+  <programme start="20261215120000 -0600" stop="20261215123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261215123000 -0600" stop="20261215130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261215130000 -0600" stop="20261215133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261215133000 -0600" stop="20261215140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261215140000 -0600" stop="20261215160000 -0600" channel="swaagtv">
+    <title>The Black Emperor of Broadway (2020)</title>
+    <desc>Charles S. Gilpin becomes the first African American actor on Broadway when he lands the lead role in Eugene O'Neill's "The Emperor Jones."</desc>
+  </programme>
+  <programme start="20261215160000 -0600" stop="20261215163000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261215163000 -0600" stop="20261215190000 -0600" channel="swaagtv">
+    <title>Illicit (2017)</title>
+    <desc>Sasha and Guy's marriage is tested when they are each seduced by sexy, young lovers, both with dark pasts and hidden agendas.</desc>
+  </programme>
+  <programme start="20261215190000 -0600" stop="20261215210000 -0600" channel="swaagtv">
+    <title>You, Me and Christmas Makes Three (2024)</title>
+    <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
+  </programme>
+  <programme start="20261215210000 -0600" stop="20261215230000 -0600" channel="swaagtv">
+    <title>Ben &amp; Ara (2016)</title>
+    <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
+  </programme>
+  <programme start="20261215230000 -0600" stop="20261215233000 -0600" channel="swaagtv">
+    <title>Real Health</title>
+  </programme>
+  <programme start="20261215233000 -0600" stop="20261216000000 -0600" channel="swaagtv">
+    <title>Mind Matters</title>
+    <desc>Physical Fitness</desc>
+  </programme>
+  <programme start="20261216000000 -0600" stop="20261216003000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Harlem Renaissance -- Part 3</desc>
+  </programme>
+  <programme start="20261216003000 -0600" stop="20261216010000 -0600" channel="swaagtv">
+    <title>The Olive</title>
+    <desc>Getting Uglier Love may or may not be enough for Adaora and David; Anayo finally meets the mystery man.</desc>
+  </programme>
+  <programme start="20261216010000 -0600" stop="20261216033000 -0600" channel="swaagtv">
+    <title>A Match Made at Christmas (2021)</title>
+    <desc>Romantic, small-town girl Holly, and realist, career-driven, Chris aren't a likely pair, but when Holly's all-knowing great-aunt "matches" them, they don't seem to have much of a choice.</desc>
+  </programme>
+  <programme start="20261216033000 -0600" stop="20261216043000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>The Inheritance One man's quest to build the next great South African oil empire.</desc>
+  </programme>
+  <programme start="20261216043000 -0600" stop="20261216050000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261216050000 -0600" stop="20261216053000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261216053000 -0600" stop="20261216060000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
   <programme start="20261216060000 -0600" stop="20261216063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -1059,85 +1042,85 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261216070000 -0600" stop="20261216073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261216073000 -0600" stop="20261216080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
+  <programme start="20261216070000 -0600" stop="20261216080000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>The Inheritance One man's quest to build the next great South African oil empire.</desc>
   </programme>
   <programme start="20261216080000 -0600" stop="20261216100000 -0600" channel="swaagtv">
+    <title>The Black Emperor of Broadway (2020)</title>
+    <desc>Charles S. Gilpin becomes the first African American actor on Broadway when he lands the lead role in Eugene O'Neill's "The Emperor Jones."</desc>
+  </programme>
+  <programme start="20261216100000 -0600" stop="20261216120000 -0600" channel="swaagtv">
+    <title>You, Me and Christmas Makes Three (2024)</title>
+    <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
+  </programme>
+  <programme start="20261216120000 -0600" stop="20261216123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261216123000 -0600" stop="20261216130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261216130000 -0600" stop="20261216133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261216133000 -0600" stop="20261216140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261216140000 -0600" stop="20261216160000 -0600" channel="swaagtv">
     <title>Ben &amp; Ara (2016)</title>
     <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
   </programme>
-  <programme start="20261216100000 -0600" stop="20261216103000 -0600" channel="swaagtv">
+  <programme start="20261216160000 -0600" stop="20261216163000 -0600" channel="swaagtv">
     <title>Black American Experience</title>
     <desc>Harlem Renaissance -- Part 3</desc>
   </programme>
-  <programme start="20261216103000 -0600" stop="20261216123000 -0600" channel="swaagtv">
+  <programme start="20261216163000 -0600" stop="20261216183000 -0600" channel="swaagtv">
     <title>A Beautiful Soul (2012)</title>
     <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
   </programme>
-  <programme start="20261216123000 -0600" stop="20261216143000 -0600" channel="swaagtv">
+  <programme start="20261216183000 -0600" stop="20261216203000 -0600" channel="swaagtv">
     <title>The Thursday Night Club (2022)</title>
     <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
   </programme>
-  <programme start="20261216143000 -0600" stop="20261216170000 -0600" channel="swaagtv">
+  <programme start="20261216203000 -0600" stop="20261216230000 -0600" channel="swaagtv">
     <title>Illicit (2017)</title>
     <desc>Sasha and Guy's marriage is tested when they are each seduced by sexy, young lovers, both with dark pasts and hidden agendas.</desc>
   </programme>
-  <programme start="20261216170000 -0600" stop="20261216173000 -0600" channel="swaagtv">
+  <programme start="20261216230000 -0600" stop="20261216233000 -0600" channel="swaagtv">
     <title>DreamCars</title>
     <desc>German Convertibles Whether it is the Porsche 911 Cabriolet, the Audi R8 Spyder, or the Mercedes SLS AMG Roadster, German convertibles enjoy a world-wide reputation.</desc>
   </programme>
-  <programme start="20261216173000 -0600" stop="20261216180000 -0600" channel="swaagtv">
+  <programme start="20261216233000 -0600" stop="20261217000000 -0600" channel="swaagtv">
     <title>What's Really Goin' On</title>
     <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261216180000 -0600" stop="20261216183000 -0600" channel="swaagtv">
+  <programme start="20261217000000 -0600" stop="20261217003000 -0600" channel="swaagtv">
     <title>Kasi Car Culture</title>
     <desc>Wheels And Smoke Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
   </programme>
-  <programme start="20261216183000 -0600" stop="20261216190000 -0600" channel="swaagtv">
+  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="swaagtv">
     <title>Black Tax</title>
     <desc>Mi Kasi E Su Kasi Menzi is kicked out, squats in Thuli's open house and gets a reality show spot; Sihle panics over Zak's crush.</desc>
   </programme>
-  <programme start="20261216190000 -0600" stop="20261216210000 -0600" channel="swaagtv">
+  <programme start="20261217010000 -0600" stop="20261217030000 -0600" channel="swaagtv">
     <title>Gifted The King</title>
     <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
   </programme>
-  <programme start="20261216210000 -0600" stop="20261216230000 -0600" channel="swaagtv">
+  <programme start="20261217030000 -0600" stop="20261217050000 -0600" channel="swaagtv">
     <title>The Thursday Night Club (2022)</title>
     <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
   </programme>
-  <programme start="20261216230000 -0600" stop="20261216233000 -0600" channel="swaagtv">
+  <programme start="20261217050000 -0600" stop="20261217053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261216233000 -0600" stop="20261217000000 -0600" channel="swaagtv">
+  <programme start="20261217053000 -0600" stop="20261217060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261217000000 -0600" stop="20261217003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261217010000 -0600" stop="20261217033000 -0600" channel="swaagtv">
-    <title>A Match Made at Christmas (2021)</title>
-    <desc>Romantic, small-town girl Holly, and realist, career-driven, Chris aren't a likely pair, but when Holly's all-knowing great-aunt "matches" them, they don't seem to have much of a choice.</desc>
-  </programme>
-  <programme start="20261217033000 -0600" stop="20261217040000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261217040000 -0600" stop="20261217060000 -0600" channel="swaagtv">
-    <title>Gifted The King</title>
-    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
   </programme>
   <programme start="20261217060000 -0600" stop="20261217063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
@@ -1147,93 +1130,173 @@
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261217070000 -0600" stop="20261217073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261217073000 -0600" stop="20261217080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261217080000 -0600" stop="20261217100000 -0600" channel="swaagtv">
-    <title>A Beautiful Soul (2012)</title>
-    <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
-  </programme>
-  <programme start="20261217100000 -0600" stop="20261217103000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261217103000 -0600" stop="20261217130000 -0600" channel="swaagtv">
+  <programme start="20261217070000 -0600" stop="20261217093000 -0600" channel="swaagtv">
     <title>A Match Made at Christmas (2021)</title>
     <desc>Romantic, small-town girl Holly, and realist, career-driven, Chris aren't a likely pair, but when Holly's all-knowing great-aunt "matches" them, they don't seem to have much of a choice.</desc>
   </programme>
-  <programme start="20261217130000 -0600" stop="20261217150000 -0600" channel="swaagtv">
+  <programme start="20261217093000 -0600" stop="20261217100000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261217100000 -0600" stop="20261217120000 -0600" channel="swaagtv">
+    <title>Gifted The King</title>
+    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
+  </programme>
+  <programme start="20261217120000 -0600" stop="20261217123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261217123000 -0600" stop="20261217130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261217130000 -0600" stop="20261217133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261217133000 -0600" stop="20261217140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261217140000 -0600" stop="20261217160000 -0600" channel="swaagtv">
+    <title>A Beautiful Soul (2012)</title>
+    <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
+  </programme>
+  <programme start="20261217160000 -0600" stop="20261217163000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261217163000 -0600" stop="20261217190000 -0600" channel="swaagtv">
+    <title>A Match Made at Christmas (2021)</title>
+    <desc>Romantic, small-town girl Holly, and realist, career-driven, Chris aren't a likely pair, but when Holly's all-knowing great-aunt "matches" them, they don't seem to have much of a choice.</desc>
+  </programme>
+  <programme start="20261217190000 -0600" stop="20261217210000 -0600" channel="swaagtv">
     <title>Ben &amp; Ara (2016)</title>
     <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
   </programme>
-  <programme start="20261217150000 -0600" stop="20261217170000 -0600" channel="swaagtv">
+  <programme start="20261217210000 -0600" stop="20261217230000 -0600" channel="swaagtv">
     <title>You, Me and Christmas Makes Three (2024)</title>
     <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
   </programme>
-  <programme start="20261217170000 -0600" stop="20261217173000 -0600" channel="swaagtv">
+  <programme start="20261217230000 -0600" stop="20261217233000 -0600" channel="swaagtv">
     <title>Finest Homes</title>
     <desc>Finest Homes explores the world of architecture, interior design, landscaping to all the elements that turn a house into a home.</desc>
   </programme>
-  <programme start="20261217173000 -0600" stop="20261217180000 -0600" channel="swaagtv">
+  <programme start="20261217233000 -0600" stop="20261218000000 -0600" channel="swaagtv">
     <title>Black American Experience</title>
     <desc>Harlem Renaissance -- Part 3</desc>
   </programme>
-  <programme start="20261217180000 -0600" stop="20261217183000 -0600" channel="swaagtv">
+  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="swaagtv">
     <title>Hush</title>
     <desc>A tale of fashion, politics and ambition, involving the lives of members of high society in the city of Lagos; intrigue swirls around the relationship of Bem, a big-time designer, and Arinola, a rising politician.</desc>
   </programme>
-  <programme start="20261217183000 -0600" stop="20261217190000 -0600" channel="swaagtv">
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="swaagtv">
     <title>The Wild</title>
     <desc>Jack begins to fear that Bernie could be in real danger from Itumeleng and begins to insinuate his way between Tristan and Kate, which infuriates Tristan; Tiro takes matters into his own hands.</desc>
   </programme>
-  <programme start="20261217190000 -0600" stop="20261217213000 -0600" channel="swaagtv">
+  <programme start="20261218010000 -0600" stop="20261218033000 -0600" channel="swaagtv">
     <title>Illicit (2017)</title>
     <desc>Sasha and Guy's marriage is tested when they are each seduced by sexy, young lovers, both with dark pasts and hidden agendas.</desc>
   </programme>
-  <programme start="20261217213000 -0600" stop="20261217223000 -0600" channel="swaagtv">
+  <programme start="20261218033000 -0600" stop="20261218043000 -0600" channel="swaagtv">
     <title>The Smart Money Woman</title>
     <desc>Episode 7 Amid romantic and financial losses, the women learn to invest in themselves.</desc>
   </programme>
-  <programme start="20261217223000 -0600" stop="20261217230000 -0600" channel="swaagtv">
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="swaagtv">
     <title>DreamCars</title>
     <desc>German Convertibles Whether it is the Porsche 911 Cabriolet, the Audi R8 Spyder, or the Mercedes SLS AMG Roadster, German convertibles enjoy a world-wide reputation.</desc>
   </programme>
-  <programme start="20261217230000 -0600" stop="20261217233000 -0600" channel="swaagtv">
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261217233000 -0600" stop="20261218000000 -0600" channel="swaagtv">
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="swaagtv">
+  <programme start="20261218060000 -0600" stop="20261218063000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="swaagtv">
+  <programme start="20261218063000 -0600" stop="20261218070000 -0600" channel="swaagtv">
     <title>Paid Programming</title>
     <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261218010000 -0600" stop="20261218030000 -0600" channel="swaagtv">
+  <programme start="20261218070000 -0600" stop="20261218090000 -0600" channel="swaagtv">
     <title>Ben &amp; Ara (2016)</title>
     <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
   </programme>
-  <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="swaagtv">
+  <programme start="20261218090000 -0600" stop="20261218093000 -0600" channel="swaagtv">
     <title>Music Revolution</title>
     <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
   </programme>
-  <programme start="20261218033000 -0600" stop="20261218040000 -0600" channel="swaagtv">
+  <programme start="20261218093000 -0600" stop="20261218100000 -0600" channel="swaagtv">
     <title>Black American Experience</title>
     <desc>Harlem Renaissance -- Part 3</desc>
   </programme>
-  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="swaagtv">
+  <programme start="20261218100000 -0600" stop="20261218120000 -0600" channel="swaagtv">
     <title>The Thursday Night Club (2022)</title>
     <desc>Some college students are compelled by an inspiring man who challenges them to follow signs from heaven.</desc>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218123000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261218123000 -0600" stop="20261218130000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218133000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261218133000 -0600" stop="20261218140000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218160000 -0600" channel="swaagtv">
+    <title>Christmas in Carolina (2020)</title>
+    <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218163000 -0600" channel="swaagtv">
+    <title>Black Tax</title>
+    <desc>Mi Kasi E Su Kasi Menzi is kicked out, squats in Thuli's open house and gets a reality show spot; Sihle panics over Zak's crush.</desc>
+  </programme>
+  <programme start="20261218163000 -0600" stop="20261218170000 -0600" channel="swaagtv">
+    <title>Finest Homes</title>
+    <desc>Finest Homes explores the world of architecture, interior design, landscaping to all the elements that turn a house into a home.</desc>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218190000 -0600" channel="swaagtv">
+    <title>Ben &amp; Ara (2016)</title>
+    <desc>Two Ph.D. candidates, one an African Muslim and the other an agnostic, begin a romance after meeting at a museum. They discover that a love between different cultures and religions may have consequences.</desc>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218210000 -0600" channel="swaagtv">
+    <title>A Beautiful Soul (2012)</title>
+    <desc>R&amp;B superstar Andre Stephens' perfect life is shattered when he is attacked and left clinging to life. He floats through a spiritual journey between Earth and heaven where he re-evaluates his life and faith.</desc>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218230000 -0600" channel="swaagtv">
+    <title>Gifted The King</title>
+    <desc>When Professor Pinch plots to spoil Christmas, Splash and Coral look beyond the gifts and lights. In a Christmas stage musical, a stranger tells how two angels discovered why their King would leave heaven.</desc>
+  </programme>
+  <programme start="20261218230000 -0600" stop="20261218233000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
+  </programme>
+  <programme start="20261218233000 -0600" stop="20261219000000 -0600" channel="swaagtv">
+    <title>Music Revolution</title>
+    <desc>Robin Thicke; J. Cole Robin Thicke; J. Cole.</desc>
+  </programme>
+  <programme start="20261219000000 -0600" stop="20261219010000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>The Inheritance One man's quest to build the next great South African oil empire.</desc>
+  </programme>
+  <programme start="20261219010000 -0600" stop="20261219030000 -0600" channel="swaagtv">
+    <title>You, Me and Christmas Makes Three (2024)</title>
+    <desc>A misplaced suitcase unites a fired tech marketer and a disgraced newsman, helping them find love that they never knew existed.</desc>
+  </programme>
+  <programme start="20261219030000 -0600" stop="20261219050000 -0600" channel="swaagtv">
+    <title>Christmas in Carolina (2020)</title>
+    <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
   </programme>
   <programme start="20261205080000 -0600" stop="20261205094000 -0600" channel="nost">
     <title>Abbott &amp; Costello Meet Frankenstein</title>
@@ -1262,57 +1325,6 @@
   <programme start="20261206101500 -0600" stop="20261207000000 -0600" channel="nost">
     <title>Once Upon a Time in the West</title>
     <desc>(1968, PG-13) Starring Henry Fonda, Charles Bronson, Claudia Cardinale, and Jason Robards In this sweeping western masterpiece, a mysterious drifter known only as Harmonica partners with an unlikely outlaw to defend a widow’s land from a ruthless assassin hired by a powerful railroad tycoon, culminating in a haunting showdown shaped by revenge, greed, and the fading myth of the American frontier. Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent</desc>
-  </programme>
-  <programme start="20261203220000 -0600" stop="20261204040000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Programming</title>
-  </programme>
-  <programme start="20261204040000 -0600" stop="20261204050000 -0600" channel="TVC.caribbean">
-    <title>Morning Inspiration</title>
-  </programme>
-  <programme start="20261204050000 -0600" stop="20261204060000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261204060000 -0600" stop="20261204080000 -0600" channel="TVC.caribbean">
-    <title>Island Tea</title>
-  </programme>
-  <programme start="20261204080000 -0600" stop="20261204090000 -0600" channel="TVC.caribbean">
-    <title>Main Event</title>
-  </programme>
-  <programme start="20261204090000 -0600" stop="20261204093000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261204093000 -0600" stop="20261204100000 -0600" channel="TVC.caribbean">
-    <title>Inside Government</title>
-  </programme>
-  <programme start="20261204100000 -0600" stop="20261204110000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261204110000 -0600" stop="20261204130000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Concert</title>
-  </programme>
-  <programme start="20261204130000 -0600" stop="20261204150000 -0600" channel="TVC.caribbean">
-    <title>Sports</title>
-  </programme>
-  <programme start="20261204150000 -0600" stop="20261204153000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261204153000 -0600" stop="20261204160000 -0600" channel="TVC.caribbean">
-    <title>Inside Government</title>
-  </programme>
-  <programme start="20261204160000 -0600" stop="20261204170000 -0600" channel="TVC.caribbean">
-    <title>Main Event</title>
-  </programme>
-  <programme start="20261204170000 -0600" stop="20261204180000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261204180000 -0600" stop="20261204190000 -0600" channel="TVC.caribbean">
-    <title>JIFE Music Show</title>
-  </programme>
-  <programme start="20261204190000 -0600" stop="20261204210000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Concert</title>
-  </programme>
-  <programme start="20261204210000 -0600" stop="20261204220000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
   </programme>
   <programme start="20261204220000 -0600" stop="20261205040000 -0600" channel="TVC.caribbean">
     <title>Caribbean Programming</title>
@@ -2001,36 +2013,56 @@
   <programme start="20261217210000 -0600" stop="20261217220000 -0600" channel="TVC.caribbean">
     <title>Caribbean News World</title>
   </programme>
-  <programme start="20261203220000 -0600" stop="20261204140000 -0600" channel="ZIZ.tv">
-    <title>Archive Classics</title>
-    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
+  <programme start="20261217220000 -0600" stop="20261218040000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Programming</title>
   </programme>
-  <programme start="20261204140000 -0600" stop="20261204150000 -0600" channel="ZIZ.tv">
-    <title>Afternoon Line-Up</title>
-    <desc>Community programming and features</desc>
+  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="TVC.caribbean">
+    <title>Morning Inspiration</title>
   </programme>
-  <programme start="20261204150000 -0600" stop="20261204160000 -0600" channel="ZIZ.tv">
-    <title>Community Spotlight</title>
-    <desc>Stories from across the Federation</desc>
+  <programme start="20261218050000 -0600" stop="20261218060000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
-  <programme start="20261204160000 -0600" stop="20261204170000 -0600" channel="ZIZ.tv">
-    <title>Health Wise</title>
-    <desc>The medical and wellness show</desc>
+  <programme start="20261218060000 -0600" stop="20261218080000 -0600" channel="TVC.caribbean">
+    <title>Island Tea</title>
   </programme>
-  <programme start="20261204170000 -0600" stop="20261204180000 -0600" channel="ZIZ.tv">
-    <title>ZIZ Evening News</title>
-    <desc>The day's headlines, live</desc>
+  <programme start="20261218080000 -0600" stop="20261218090000 -0600" channel="TVC.caribbean">
+    <title>Main Event</title>
   </programme>
-  <programme start="20261204180000 -0600" stop="20261204190000 -0600" channel="ZIZ.tv">
-    <title>Federation Focus</title>
-    <desc>In-depth interviews and analysis</desc>
+  <programme start="20261218090000 -0600" stop="20261218093000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
   </programme>
-  <programme start="20261204190000 -0600" stop="20261204200000 -0600" channel="ZIZ.tv">
-    <title>Live Local Show</title>
+  <programme start="20261218093000 -0600" stop="20261218100000 -0600" channel="TVC.caribbean">
+    <title>Inside Government</title>
   </programme>
-  <programme start="20261204200000 -0600" stop="20261204220000 -0600" channel="ZIZ.tv">
-    <title>Policing With You</title>
-    <desc>Public safety with the Police Force</desc>
+  <programme start="20261218100000 -0600" stop="20261218110000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218130000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Concert</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218150000 -0600" channel="TVC.caribbean">
+    <title>Sports</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218153000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
+  </programme>
+  <programme start="20261218153000 -0600" stop="20261218160000 -0600" channel="TVC.caribbean">
+    <title>Inside Government</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218170000 -0600" channel="TVC.caribbean">
+    <title>Main Event</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="TVC.caribbean">
+    <title>JIFE Music Show</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218210000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Concert</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218220000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
   <programme start="20261204220000 -0600" stop="20261205140000 -0600" channel="ZIZ.tv">
     <title>Archive Classics</title>
@@ -2413,128 +2445,36 @@
     <title>Policing With You</title>
     <desc>Public safety with the Police Force</desc>
   </programme>
-  <programme start="20261203040000 -0600" stop="20261203040500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261217220000 -0600" stop="20261218140000 -0600" channel="ZIZ.tv">
+    <title>Archive Classics</title>
+    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
   </programme>
-  <programme start="20261203040500 -0600" stop="20261203050000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="ZIZ.tv">
+    <title>Afternoon Line-Up</title>
+    <desc>Community programming and features</desc>
   </programme>
-  <programme start="20261203050000 -0600" stop="20261203050500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261218150000 -0600" stop="20261218160000 -0600" channel="ZIZ.tv">
+    <title>Community Spotlight</title>
+    <desc>Stories from across the Federation</desc>
   </programme>
-  <programme start="20261203050500 -0600" stop="20261203053000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261218160000 -0600" stop="20261218170000 -0600" channel="ZIZ.tv">
+    <title>Health Wise</title>
+    <desc>The medical and wellness show</desc>
   </programme>
-  <programme start="20261203053000 -0600" stop="20261203060000 -0600" channel="WESN.tt">
-    <title>France 24</title>
+  <programme start="20261218170000 -0600" stop="20261218180000 -0600" channel="ZIZ.tv">
+    <title>ZIZ Evening News</title>
+    <desc>The day's headlines, live</desc>
   </programme>
-  <programme start="20261203060000 -0600" stop="20261203070000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
+  <programme start="20261218180000 -0600" stop="20261218190000 -0600" channel="ZIZ.tv">
+    <title>Federation Focus</title>
+    <desc>In-depth interviews and analysis</desc>
   </programme>
-  <programme start="20261203070000 -0600" stop="20261203070500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261218190000 -0600" stop="20261218200000 -0600" channel="ZIZ.tv">
+    <title>Live Local Show</title>
   </programme>
-  <programme start="20261203070500 -0600" stop="20261203073000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261203073000 -0600" stop="20261203080000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203080000 -0600" stop="20261203080500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203080500 -0600" stop="20261203083000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261203083000 -0600" stop="20261203090000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261203090000 -0600" stop="20261203090500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203090500 -0600" stop="20261203093000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261203093000 -0600" stop="20261203100000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203100000 -0600" stop="20261203100500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203100500 -0600" stop="20261203110000 -0600" channel="WESN.tt">
-    <title>What's Up Doc (Season 3) (Repeat)</title>
-  </programme>
-  <programme start="20261203110000 -0600" stop="20261203110500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203110500 -0600" stop="20261203120000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203120500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203120500 -0600" stop="20261203123000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203123000 -0600" stop="20261203140000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261203140000 -0600" stop="20261203140500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203140500 -0600" stop="20261203143000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203143000 -0600" stop="20261203150000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203150000 -0600" stop="20261203150500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203150500 -0600" stop="20261203153000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261203153000 -0600" stop="20261203160000 -0600" channel="WESN.tt">
-    <title>Psyched (Repeat)</title>
-  </programme>
-  <programme start="20261203160000 -0600" stop="20261203160500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261203160500 -0600" stop="20261203173000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261203173000 -0600" stop="20261203180000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261203180000 -0600" stop="20261203183000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261203183000 -0600" stop="20261203190000 -0600" channel="WESN.tt">
-    <title>WE Comedy Jam</title>
-  </programme>
-  <programme start="20261203190000 -0600" stop="20261203203000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261203203000 -0600" stop="20261203220000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261203220000 -0600" stop="20261203233000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261203233000 -0600" stop="20261204000000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261204000000 -0600" stop="20261204013000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261204013000 -0600" stop="20261204030000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261204030000 -0600" stop="20261204033000 -0600" channel="WESN.tt">
-    <title>Strictly Legal</title>
-  </programme>
-  <programme start="20261204033000 -0600" stop="20261204040000 -0600" channel="WESN.tt">
-    <title>Religious Program: Luminous Mysteries</title>
+  <programme start="20261218200000 -0600" stop="20261218220000 -0600" channel="ZIZ.tv">
+    <title>Policing With You</title>
+    <desc>Public safety with the Police Force</desc>
   </programme>
   <programme start="20261204040000 -0600" stop="20261204040500 -0600" channel="WESN.tt">
     <title>WESN News</title>
@@ -3769,131 +3709,131 @@
   <programme start="20261218030000 -0600" stop="20261218033000 -0600" channel="WESN.tt">
     <title>Strictly Legal</title>
   </programme>
-  <programme start="20261203230000 -0600" stop="20261204000000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261218033000 -0600" stop="20261218040000 -0600" channel="WESN.tt">
+    <title>Religious Program: Luminous Mysteries</title>
   </programme>
-  <programme start="20261204000000 -0600" stop="20261204003000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261218040000 -0600" stop="20261218040500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204003000 -0600" stop="20261204010000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261218040500 -0600" stop="20261218050000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261204010000 -0600" stop="20261204013000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261218050000 -0600" stop="20261218050500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204013000 -0600" stop="20261204020000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261218050500 -0600" stop="20261218053000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261204020000 -0600" stop="20261204023000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204023000 -0600" stop="20261204030000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261204030000 -0600" stop="20261204040000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261218070000 -0600" stop="20261218070500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204040000 -0600" stop="20261204043000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261218070500 -0600" stop="20261218073000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261204043000 -0600" stop="20261204050000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261218073000 -0600" stop="20261218080000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204050000 -0600" stop="20261204053000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261218080000 -0600" stop="20261218080500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204053000 -0600" stop="20261204060000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261218080500 -0600" stop="20261218083000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
   </programme>
-  <programme start="20261204060000 -0600" stop="20261204063000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
+  <programme start="20261218083000 -0600" stop="20261218090000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204063000 -0600" stop="20261204070000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261218090000 -0600" stop="20261218090500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204070000 -0600" stop="20261204080000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261218090500 -0600" stop="20261218093000 -0600" channel="WESN.tt">
+    <title>One on One (Repeat)</title>
   </programme>
-  <programme start="20261204080000 -0600" stop="20261204083000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261218093000 -0600" stop="20261218100000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204083000 -0600" stop="20261204090000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261218100000 -0600" stop="20261218100500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204090000 -0600" stop="20261204093000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261218100500 -0600" stop="20261218110000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204093000 -0600" stop="20261204100000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261218110000 -0600" stop="20261218110500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204100000 -0600" stop="20261204103000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261218110500 -0600" stop="20261218120000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204103000 -0600" stop="20261204110000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261218120000 -0600" stop="20261218120500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204110000 -0600" stop="20261204120000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261218120500 -0600" stop="20261218123000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204120000 -0600" stop="20261204123000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261218123000 -0600" stop="20261218140000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261204123000 -0600" stop="20261204130000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261218140000 -0600" stop="20261218140500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204130000 -0600" stop="20261204133000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261218140500 -0600" stop="20261218143000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204133000 -0600" stop="20261204140000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261218143000 -0600" stop="20261218150000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204140000 -0600" stop="20261204143000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
+  <programme start="20261218150000 -0600" stop="20261218150500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204143000 -0600" stop="20261204150000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261218150500 -0600" stop="20261218153000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204150000 -0600" stop="20261204160000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261218153000 -0600" stop="20261218160000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson (Repeat)</title>
   </programme>
-  <programme start="20261204160000 -0600" stop="20261204163000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261218160000 -0600" stop="20261218160500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261204163000 -0600" stop="20261204170000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261218160500 -0600" stop="20261218173000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261204170000 -0600" stop="20261204173000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261218173000 -0600" stop="20261218180000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
   </programme>
-  <programme start="20261204173000 -0600" stop="20261204180000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261218180000 -0600" stop="20261218183000 -0600" channel="WESN.tt">
+    <title>One on One</title>
   </programme>
-  <programme start="20261204180000 -0600" stop="20261204183000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261218183000 -0600" stop="20261218190000 -0600" channel="WESN.tt">
+    <title>Long Story Short</title>
   </programme>
-  <programme start="20261204183000 -0600" stop="20261204190000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261218190000 -0600" stop="20261218203000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261204190000 -0600" stop="20261204200000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261218203000 -0600" stop="20261218220000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261204200000 -0600" stop="20261204203000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261218220000 -0600" stop="20261218233000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261204203000 -0600" stop="20261204210000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261218233000 -0600" stop="20261219000000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261204210000 -0600" stop="20261204213000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261219000000 -0600" stop="20261219013000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261204213000 -0600" stop="20261204220000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261219013000 -0600" stop="20261219030000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261204220000 -0600" stop="20261204223000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
+  <programme start="20261219030000 -0600" stop="20261219033000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
   </programme>
-  <programme start="20261204223000 -0600" stop="20261204230000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261219033000 -0600" stop="20261219040000 -0600" channel="WESN.tt">
+    <title>Religious Program: Joyful Mysteries</title>
   </programme>
   <programme start="20261204230000 -0600" stop="20261205000000 -0600" channel="TheLoop.watc">
     <title>The Lucy Show</title>
@@ -5359,50 +5299,131 @@
   <programme start="20261217223000 -0600" stop="20261217230000 -0600" channel="TheLoop.watc">
     <title>My Little Margie</title>
   </programme>
-  <programme start="20261203235800 -0500" stop="20261204020000 -0500" channel="WWON.ny48">
-    <title lang="en">The Midnight Movie</title>
+  <programme start="20261217230000 -0600" stop="20261218000000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
   </programme>
-  <programme start="20261204020000 -0500" stop="20261204060000 -0500" channel="WWON.ny48">
-    <title lang="en">Late Movies &amp; Late Late Movies</title>
+  <programme start="20261218000000 -0600" stop="20261218003000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
   </programme>
-  <programme start="20261204060000 -0500" stop="20261204100000 -0500" channel="WWON.ny48">
-    <title lang="en">The Early Show</title>
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
   </programme>
-  <programme start="20261204100000 -0500" stop="20261204110000 -0500" channel="WWON.ny48">
-    <title lang="en">Hawkeye &amp; The Last Of The Mohicans</title>
+  <programme start="20261218010000 -0600" stop="20261218013000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
   </programme>
-  <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="WWON.ny48">
-    <title lang="en">Yancy Derringer</title>
+  <programme start="20261218013000 -0600" stop="20261218020000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
   </programme>
-  <programme start="20261204120000 -0500" stop="20261204130000 -0500" channel="WWON.ny48">
-    <title lang="en">Sky King</title>
+  <programme start="20261218020000 -0600" stop="20261218023000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
   </programme>
-  <programme start="20261204130000 -0500" stop="20261204140000 -0500" channel="WWON.ny48">
-    <title lang="en">It's About Time</title>
+  <programme start="20261218023000 -0600" stop="20261218030000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
   </programme>
-  <programme start="20261204140000 -0500" stop="20261204150000 -0500" channel="WWON.ny48">
-    <title lang="en">Follow That Man</title>
+  <programme start="20261218030000 -0600" stop="20261218040000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
   </programme>
-  <programme start="20261204150000 -0500" stop="20261204160000 -0500" channel="WWON.ny48">
-    <title lang="en">Lights Out</title>
+  <programme start="20261218040000 -0600" stop="20261218043000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
   </programme>
-  <programme start="20261204160000 -0500" stop="20261204170000 -0500" channel="WWON.ny48">
-    <title lang="en">Sherlock Holmes</title>
+  <programme start="20261218043000 -0600" stop="20261218050000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
   </programme>
-  <programme start="20261204170000 -0500" stop="20261204180000 -0500" channel="WWON.ny48">
-    <title lang="en">Decoy</title>
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
   </programme>
-  <programme start="20261204180000 -0500" stop="20261204190000 -0500" channel="WWON.ny48">
-    <title lang="en">The Red Skelton Show</title>
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
   </programme>
-  <programme start="20261204190000 -0500" stop="20261204193000 -0500" channel="WWON.ny48">
-    <title lang="en">The Chad &amp; Bunny Show</title>
+  <programme start="20261218060000 -0600" stop="20261218063000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
   </programme>
-  <programme start="20261204193000 -0500" stop="20261204200000 -0500" channel="WWON.ny48">
-    <title lang="en">Super Mega Trivia Slam</title>
+  <programme start="20261218063000 -0600" stop="20261218070000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
   </programme>
-  <programme start="20261204200000 -0500" stop="20261204235800 -0500" channel="WWON.ny48">
-    <title lang="en">Primetime Movie Showcases</title>
+  <programme start="20261218070000 -0600" stop="20261218080000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
+  </programme>
+  <programme start="20261218080000 -0600" stop="20261218083000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
+  </programme>
+  <programme start="20261218083000 -0600" stop="20261218090000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
+  </programme>
+  <programme start="20261218090000 -0600" stop="20261218093000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
+  </programme>
+  <programme start="20261218093000 -0600" stop="20261218100000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
+  </programme>
+  <programme start="20261218100000 -0600" stop="20261218103000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
+  </programme>
+  <programme start="20261218103000 -0600" stop="20261218110000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
+  </programme>
+  <programme start="20261218110000 -0600" stop="20261218120000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
+  </programme>
+  <programme start="20261218120000 -0600" stop="20261218123000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
+  </programme>
+  <programme start="20261218123000 -0600" stop="20261218130000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
+  </programme>
+  <programme start="20261218130000 -0600" stop="20261218133000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
+  </programme>
+  <programme start="20261218133000 -0600" stop="20261218140000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
+  </programme>
+  <programme start="20261218140000 -0600" stop="20261218143000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
+  </programme>
+  <programme start="20261218143000 -0600" stop="20261218150000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
+  </programme>
+  <programme start="20261218150000 -0600" stop="20261218160000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
+  </programme>
+  <programme start="20261218160000 -0600" stop="20261218163000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
+  </programme>
+  <programme start="20261218163000 -0600" stop="20261218170000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
+  </programme>
+  <programme start="20261218170000 -0600" stop="20261218173000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
+  </programme>
+  <programme start="20261218173000 -0600" stop="20261218180000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
+  </programme>
+  <programme start="20261218180000 -0600" stop="20261218183000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
+  </programme>
+  <programme start="20261218183000 -0600" stop="20261218190000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
+  </programme>
+  <programme start="20261218190000 -0600" stop="20261218200000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
+  </programme>
+  <programme start="20261218200000 -0600" stop="20261218203000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
+  </programme>
+  <programme start="20261218203000 -0600" stop="20261218210000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
+  </programme>
+  <programme start="20261218210000 -0600" stop="20261218213000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
+  </programme>
+  <programme start="20261218213000 -0600" stop="20261218220000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
+  </programme>
+  <programme start="20261218220000 -0600" stop="20261218223000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
+  </programme>
+  <programme start="20261218223000 -0600" stop="20261218230000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
   </programme>
   <programme start="20261204235800 -0500" stop="20261205020000 -0500" channel="WWON.ny48">
     <title lang="en">The Midnight Movie</title>
@@ -6777,5 +6798,56 @@
   </programme>
   <programme start="20270102235800 -0500" stop="20270103013000 -0500" channel="WWON.ny48">
     <title lang="en">Chiller Night Theatre</title>
+  </programme>
+  <programme start="20270103013000 -0500" stop="20270103030000 -0500" channel="WWON.ny48">
+    <title lang="en">Livingston Presents</title>
+  </programme>
+  <programme start="20270103030000 -0500" stop="20270103090000 -0500" channel="WWON.ny48">
+    <title lang="en">Creature Triple Features</title>
+  </programme>
+  <programme start="20270103090000 -0500" stop="20270103093000 -0500" channel="WWON.ny48">
+    <title lang="en">Cooking with Vlada</title>
+  </programme>
+  <programme start="20270103093000 -0500" stop="20270103100000 -0500" channel="WWON.ny48">
+    <title lang="en">Shatkin FIRST Down</title>
+  </programme>
+  <programme start="20270103100000 -0500" stop="20270103110000 -0500" channel="WWON.ny48">
+    <title lang="en">Off the Cuff with Craig Mitchell</title>
+  </programme>
+  <programme start="20270103110000 -0500" stop="20270103120000 -0500" channel="WWON.ny48">
+    <title lang="en">Sidewalks Entertainment</title>
+  </programme>
+  <programme start="20270103120000 -0500" stop="20270103130000 -0500" channel="WWON.ny48">
+    <title lang="en">The Neil Haley Show</title>
+  </programme>
+  <programme start="20270103130000 -0500" stop="20270103140000 -0500" channel="WWON.ny48">
+    <title lang="en">Passionate Living</title>
+  </programme>
+  <programme start="20270103140000 -0500" stop="20270103150000 -0500" channel="WWON.ny48">
+    <title lang="en">History Highway</title>
+  </programme>
+  <programme start="20270103150000 -0500" stop="20270103153000 -0500" channel="WWON.ny48">
+    <title lang="en">Upstaged</title>
+  </programme>
+  <programme start="20270103153000 -0500" stop="20270103160000 -0500" channel="WWON.ny48">
+    <title lang="en">The House on the Hill</title>
+  </programme>
+  <programme start="20270103160000 -0500" stop="20270103170000 -0500" channel="WWON.ny48">
+    <title lang="en">Baby Blues Art Presents</title>
+  </programme>
+  <programme start="20270103170000 -0500" stop="20270103180000 -0500" channel="WWON.ny48">
+    <title lang="en">Woodsongs TV Show</title>
+  </programme>
+  <programme start="20270103180000 -0500" stop="20270103200000 -0500" channel="WWON.ny48">
+    <title lang="en">Demented Features</title>
+  </programme>
+  <programme start="20270103200000 -0500" stop="20270103220000 -0500" channel="WWON.ny48">
+    <title lang="en">The Mummy &amp; The Monkey</title>
+  </programme>
+  <programme start="20270103220000 -0500" stop="20270103233000 -0500" channel="WWON.ny48">
+    <title lang="en">After Hours Cinema</title>
+  </programme>
+  <programme start="20270103233000 -0500" stop="20270104020000 -0500" channel="WWON.ny48">
+    <title lang="en">Cinema Insomnia with Mr. Lobo</title>
   </programme>
 </tv>
