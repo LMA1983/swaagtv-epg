@@ -22,98 +22,6 @@
     <display-name>NY 48 (WWON-TV)</display-name>
     <display-name>WWON-TV</display-name>
   </channel>
-  <programme start="20261208050000 -0600" stop="20261208070000 -0600" channel="swaagtv">
-    <title>When it Comes Around (2018)</title>
-    <desc>A young, successful sports executive falls in love with a new agent at his office. The beautiful woman manipulates him and uses him as a pawn for her advancement.</desc>
-  </programme>
-  <programme start="20261208070000 -0600" stop="20261208073000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261208073000 -0600" stop="20261208080000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208083000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261208083000 -0600" stop="20261208090000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261208090000 -0600" stop="20261208110000 -0600" channel="swaagtv">
-    <title>Strong Hold (2024)</title>
-    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208113000 -0600" channel="swaagtv">
-    <title>What's Really Goin' On</title>
-    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
-  </programme>
-  <programme start="20261208113000 -0600" stop="20261208140000 -0600" channel="swaagtv">
-    <title>Forbidden Fruits (2006)</title>
-    <desc>A college student faces the wrath of a violent cousin who disapproves of his interracial romance.</desc>
-  </programme>
-  <programme start="20261208140000 -0600" stop="20261208160000 -0600" channel="swaagtv">
-    <title>Gingersnap Christmas (2024)</title>
-    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
-  </programme>
-  <programme start="20261208160000 -0600" stop="20261208180000 -0600" channel="swaagtv">
-    <title>One Day of Freedom (2016)</title>
-    <desc>The best day of Benjamin Black's life quickly turns into his worst nightmare.</desc>
-  </programme>
-  <programme start="20261208180000 -0600" stop="20261208183000 -0600" channel="swaagtv">
-    <title>Real Health</title>
-    <desc>Curing Addictions Explores holistic health solutions that lead to a physically, emotionally and mentally healthier body, mind and soul.</desc>
-  </programme>
-  <programme start="20261208183000 -0600" stop="20261208190000 -0600" channel="swaagtv">
-    <title>Mind Matters</title>
-    <desc>Schizophrenia</desc>
-  </programme>
-  <programme start="20261208190000 -0600" stop="20261208193000 -0600" channel="swaagtv">
-    <title>Black American Experience</title>
-    <desc>Black American Experience, Harlem Renaissance - Part 2</desc>
-  </programme>
-  <programme start="20261208193000 -0600" stop="20261208200000 -0600" channel="swaagtv">
-    <title>The Olive</title>
-    <desc>Family Is Everything Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
-  </programme>
-  <programme start="20261208200000 -0600" stop="20261208223000 -0600" channel="swaagtv">
-    <title>The Gift of Christmas (2020)</title>
-    <desc>A Kentucky family comes together for a Christmas Eve church concert.</desc>
-  </programme>
-  <programme start="20261208223000 -0600" stop="20261208233000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
-  </programme>
-  <programme start="20261208233000 -0600" stop="20261209000000 -0600" channel="swaagtv">
-    <title>Kasi Car Culture</title>
-    <desc>Unforgettable Experience Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
-  </programme>
-  <programme start="20261209000000 -0600" stop="20261209003000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261209010000 -0600" stop="20261209013000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261209013000 -0600" stop="20261209020000 -0600" channel="swaagtv">
-    <title>Paid Programming</title>
-    <desc>Paid programming.</desc>
-  </programme>
-  <programme start="20261209020000 -0600" stop="20261209030000 -0600" channel="swaagtv">
-    <title>Jacob's Cross</title>
-    <desc>Episode 6 As Bola cements his control in Lagos, Folake and Jacob realize they must fight for the Abayomi inheritance that is rightfully theirs.</desc>
-  </programme>
-  <programme start="20261209030000 -0600" stop="20261209050000 -0600" channel="swaagtv">
-    <title>Strong Hold (2024)</title>
-    <desc>Tay and Phil's newfound love faces an unexpected and earth-shattering challenge when they discover that their parents share a long-held secret from the past.</desc>
-  </programme>
   <programme start="20261209050000 -0600" stop="20261209070000 -0600" channel="swaagtv">
     <title>Gingersnap Christmas (2024)</title>
     <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
@@ -1230,61 +1138,95 @@
     <title>DreamCars</title>
     <desc>Italian Supercars Italian supercars are some of the most exciting cars in the world; from Ferrari, Lamborghini Aventador or the Pagani Huayra, they are the most beautiful and the fastest cars in the world.</desc>
   </programme>
-  <programme start="20261208003000 -0600" stop="20261208021500 -0600" channel="nost">
-    <title>The Cocoanuts</title>
-    <desc>(1929, NR, ★★★★☆) At a struggling Florida hotel, a fast-talking manager, wealthy guests and a pair of schemers collide in a whirlwind of romance, music and classic comedy. The Marx Brothers, Mary Eaton, Oscar Shaw, Margaret Dumont.</desc>
+  <programme start="20261222050000 -0600" stop="20261222070000 -0600" channel="swaagtv">
+    <title>Christmas in Carolina (2020)</title>
+    <desc>Career-driven investment banker Elle has given up on love until she meets Wesley, who invites her to his hometown in South Carolina, where she rediscovers the spirit of Christmas.</desc>
   </programme>
-  <programme start="20261208021500 -0600" stop="20261208032500 -0600" channel="nost">
-    <title>Blue Steel</title>
-    <desc>(1934, Not Rated) Starring John Wayne. U.S. marshal John Carruthers observes a robbery and Sheriff Jake thinks he may be the culprit. Meanwhile the town's leading citizen is planning to rob everybody blind.</desc>
+  <programme start="20261222070000 -0600" stop="20261222073000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208032500 -0600" stop="20261208043000 -0600" channel="nost">
-    <title>The Man from Utah</title>
-    <desc>(1934, Not Rated) Starring John Wayne. In a horse-riding rodeo contest bad guys want John Weston to lose. When he doesn't go along they add some insurance: a poisoned needle just under his saddle.</desc>
+  <programme start="20261222073000 -0600" stop="20261222080000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208043000 -0600" stop="20261208053500 -0600" channel="nost">
-    <title>'Neath the Arizona Skies</title>
-    <desc>(1934, NR) Starring John Wayne. A cowboy escorts a little girl, whose mother made her the heir of a cash-able oil company, and must protect her from an outlaw as they search for the girl's father.</desc>
+  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208053500 -0600" stop="20261208073800 -0600" channel="nost">
-    <title>Star Trek II: The Wrath of Khan</title>
-    <desc>(1982, PG, ★★★★★) Admiral James T. Kirk confronts a ruthless enemy from his past who seizes a powerful experimental device and sets out for revenge. William Shatner, Leonard Nimoy and Ricardo Montalban star in this acclaimed science-fiction adventure.</desc>
+  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
   </programme>
-  <programme start="20261208073800 -0600" stop="20261208103000 -0600" channel="nost">
-    <title>How the West was Won</title>
-    <desc>(1962, G, ★★★★★) The sweeping story of one family unfolds across generations as they journey westward through war, expansion and the changing American frontier. James Stewart, John Wayne, Gregory Peck, Henry Fonda.</desc>
+  <programme start="20261222090000 -0600" stop="20261222110000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
   </programme>
-  <programme start="20261208103000 -0600" stop="20261208110000 -0600" channel="nost">
-    <title>Blondie</title>
-    <desc>S1 E15 - Dagood finds himself in a fix when Mr. Dithers mails his employees a picture of an important female client, but mistakenly identifies Dagwood as the company president.</desc>
+  <programme start="20261222110000 -0600" stop="20261222113000 -0600" channel="swaagtv">
+    <title>What's Really Goin' On</title>
+    <desc>Presenting the most interesting newsmakers, celebrities, business owners, educators, clergy, authors, civil rights leaders, and just everyday people presenting their Black Excellence and giving their take on issues affecting Chicago communities.</desc>
   </programme>
-  <programme start="20261208110000 -0600" stop="20261208140500 -0600" channel="nost">
-    <title>The Great Escape</title>
-    <desc>(1963, NR) Starring Steve McQueen, James Garner and Richard Attenborough. Allied prisoners of war plan for several hundred of their number to escape from a German camp during World War II.</desc>
+  <programme start="20261222113000 -0600" stop="20261222140000 -0600" channel="swaagtv">
+    <title>Bilal: A New Breed of Hero (2015)</title>
+    <desc>Over 1,000 years ago, a boy with dreams of being a great warrior and his sister are abducted and taken to a far away land. Growing up in a world of greed and injustice, he finds the courage to make a change.</desc>
   </programme>
-  <programme start="20261208140500 -0600" stop="20261208162500 -0600" channel="nost">
-    <title>Rebecca</title>
-    <desc>(1940, NR) Directed by Alfred Hitchcock. A wealthy man marries a young woman and takes her back to the lavish estate that was once home to his deceased first wife, but his new spouse soon discovers the servants are still loyal to the first wife and suspects they are plotting her murder.</desc>
+  <programme start="20261222140000 -0600" stop="20261222160000 -0600" channel="swaagtv">
+    <title>Lawd Have Mercy Christmas Special</title>
+    <desc>Lawd Have Mercy Christmas Special is a comical clip show in which hosts Flex Alexander and Buddy Lewis take a comical look at the lighter side of the Holiday season through discussing some of the world's funniest video clips.</desc>
   </programme>
-  <programme start="20261208162500 -0600" stop="20261208183000 -0600" channel="nost">
-    <title>Willy Wonka and the Chocolate Factory</title>
-    <desc>(1971, G) Starring Gene Wilder, Jack Albertson and Peter Ostrum. A poor but hopeful boy seeks one of the five coveted golden tickets that will send him on a tour of Willy Wonka’s mysterious chocolate factory.</desc>
+  <programme start="20261222160000 -0600" stop="20261222180000 -0600" channel="swaagtv">
+    <title>Christmas Joy Featuring Calvin Bridges</title>
   </programme>
-  <programme start="20261208183000 -0600" stop="20261208190000 -0600" channel="nost">
-    <title>Man With a Camera</title>
-    <desc>S2 E4 - A police detective asks Mike's help in documenting payoffs he believes are being made to police officers in a particular precinct.</desc>
+  <programme start="20261222180000 -0600" stop="20261222183000 -0600" channel="swaagtv">
+    <title>Real Health</title>
   </programme>
-  <programme start="20261208190000 -0600" stop="20261208212000 -0600" channel="nost">
-    <title>True Grit</title>
-    <desc>(1969, G) Starring John Wayne, Glen Campbell and Kim Darby. A drunken, hard-nosed U.S. Marshal and a Texas Ranger help a stubborn teenager track down her father's murderer in Indian Territory.</desc>
+  <programme start="20261222183000 -0600" stop="20261222190000 -0600" channel="swaagtv">
+    <title>Mind Matters</title>
+    <desc>Faith</desc>
   </programme>
-  <programme start="20261208212000 -0600" stop="20261208230000 -0600" channel="nost">
-    <title>The Producers</title>
-    <desc>(1967, PG, ★★★★☆) A failing Broadway producer and his nervous accountant hatch a scheme to make a fortune by staging a guaranteed flop. Zero Mostel and Gene Wilder star in Mel Brooks’ outrageous show-business satire.</desc>
+  <programme start="20261222190000 -0600" stop="20261222193000 -0600" channel="swaagtv">
+    <title>Black American Experience</title>
+    <desc>Black Women Who Shaped American History</desc>
   </programme>
-  <programme start="20261208230000 -0600" stop="20261209005000 -0600" channel="nost">
-    <title>Dixiana</title>
-    <desc>(1930, NR, ★★★☆☆) A Southern carnival performer becomes caught between romance, family expectations and social class in this lavish early musical. Bebe Daniels, Everett Marshall, Bert Wheeler, Robert Woolsey. Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent</desc>
+  <programme start="20261222193000 -0600" stop="20261222200000 -0600" channel="swaagtv">
+    <title>The Olive</title>
+    <desc>Who Are You Grieving widower Anayo is left to raise his three children after his wife passes away; he soon discovers that his wife led a double life, filled with secrets.</desc>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222223000 -0600" channel="swaagtv">
+    <title>Holy Hustle (2025)</title>
+    <desc>Single mom Harmony makes a living off married men of faith, exposing their double lives while fighting to give her daughter a better one.</desc>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222233000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Folake discovers her brother in Chief Abayomi's room and suspects the worst; Jacob avoids all contact with his South African family.</desc>
+  </programme>
+  <programme start="20261222233000 -0600" stop="20261223000000 -0600" channel="swaagtv">
+    <title>Kasi Car Culture</title>
+    <desc>Dream Truck Surprise Get ready for an adrenaline-pumping adventure with flips, stunts, fireworks and delicious food and drinks; dance the night away with awesome DJ performances!</desc>
+  </programme>
+  <programme start="20261223000000 -0600" stop="20261223003000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261223003000 -0600" stop="20261223010000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261223010000 -0600" stop="20261223013000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261223013000 -0600" stop="20261223020000 -0600" channel="swaagtv">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261223020000 -0600" stop="20261223030000 -0600" channel="swaagtv">
+    <title>Jacob's Cross</title>
+    <desc>Folake discovers her brother in Chief Abayomi's room and suspects the worst; Jacob avoids all contact with his South African family.</desc>
+  </programme>
+  <programme start="20261223030000 -0600" stop="20261223050000 -0600" channel="swaagtv">
+    <title>Gingersnap Christmas (2024)</title>
+    <desc>Alesha Delacroix, grieving her fiancé, reluctantly helps her grandma's charity, meeting Garrett, a charming Brit, who reignites her heart.</desc>
   </programme>
   <programme start="20261209005000 -0600" stop="20261209020000 -0600" channel="nost">
     <title>Hopalong Cassidy Enters</title>
@@ -1421,63 +1363,6 @@
   <programme start="20261220073000 -0600" stop="20261221000000 -0600" channel="nost">
     <title>Music and the Spoken Word</title>
     <desc>The world-renowned Tabernacle Choir at Temple Square invites music enthusiasts to enjoy inspirational music and spoken word from the world's longest continuous broadcast in radio and television history. Manage Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent</desc>
-  </programme>
-  <programme start="20261207220000 -0600" stop="20261208040000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Programming</title>
-  </programme>
-  <programme start="20261208040000 -0600" stop="20261208050000 -0600" channel="TVC.caribbean">
-    <title>Morning Inspiration</title>
-  </programme>
-  <programme start="20261208050000 -0600" stop="20261208060000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261208060000 -0600" stop="20261208080000 -0600" channel="TVC.caribbean">
-    <title>Island Tea</title>
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208090000 -0600" channel="TVC.caribbean">
-    <title>Insights</title>
-  </programme>
-  <programme start="20261208090000 -0600" stop="20261208093000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="TVC.caribbean">
-    <title>ECCB Connects</title>
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208110000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208130000 -0600" channel="TVC.caribbean">
-    <title>Caribbean Concert</title>
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208150000 -0600" channel="TVC.caribbean">
-    <title>Sports</title>
-  </programme>
-  <programme start="20261208150000 -0600" stop="20261208153000 -0600" channel="TVC.caribbean">
-    <title>St. Maarten Newsdesk</title>
-  </programme>
-  <programme start="20261208153000 -0600" stop="20261208160000 -0600" channel="TVC.caribbean">
-    <title>ECCB Connects</title>
-  </programme>
-  <programme start="20261208160000 -0600" stop="20261208170000 -0600" channel="TVC.caribbean">
-    <title>Insights</title>
-  </programme>
-  <programme start="20261208170000 -0600" stop="20261208180000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
-  </programme>
-  <programme start="20261208180000 -0600" stop="20261208183000 -0600" channel="TVC.caribbean">
-    <title>Newsline 360</title>
-  </programme>
-  <programme start="20261208183000 -0600" stop="20261208190000 -0600" channel="TVC.caribbean">
-    <title>On Location</title>
-  </programme>
-  <programme start="20261208190000 -0600" stop="20261208200000 -0600" channel="TVC.caribbean">
-    <title>Let's Talk With Jess</title>
-  </programme>
-  <programme start="20261208200000 -0600" stop="20261208210000 -0600" channel="TVC.caribbean">
-    <title>CAAG Top 10</title>
-  </programme>
-  <programme start="20261208210000 -0600" stop="20261208220000 -0600" channel="TVC.caribbean">
-    <title>Caribbean News World</title>
   </programme>
   <programme start="20261208220000 -0600" stop="20261209040000 -0600" channel="TVC.caribbean">
     <title>Caribbean Programming</title>
@@ -2160,37 +2045,62 @@
   <programme start="20261221210000 -0600" stop="20261221220000 -0600" channel="TVC.caribbean">
     <title>Caribbean News World</title>
   </programme>
-  <programme start="20261207220000 -0600" stop="20261208140000 -0600" channel="ZIZ.tv">
-    <title>Archive Classics</title>
-    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
+  <programme start="20261221220000 -0600" stop="20261222040000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Programming</title>
   </programme>
-  <programme start="20261208140000 -0600" stop="20261208150000 -0600" channel="ZIZ.tv">
-    <title>Afternoon Line-Up</title>
-    <desc>Community programming and features</desc>
+  <programme start="20261222040000 -0600" stop="20261222050000 -0600" channel="TVC.caribbean">
+    <title>Morning Inspiration</title>
   </programme>
-  <programme start="20261208150000 -0600" stop="20261208160000 -0600" channel="ZIZ.tv">
-    <title>Community Spotlight</title>
-    <desc>Stories from across the Federation</desc>
+  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
-  <programme start="20261208160000 -0600" stop="20261208170000 -0600" channel="ZIZ.tv">
-    <title>Health Wise</title>
-    <desc>The medical and wellness show</desc>
+  <programme start="20261222060000 -0600" stop="20261222080000 -0600" channel="TVC.caribbean">
+    <title>Island Tea</title>
   </programme>
-  <programme start="20261208170000 -0600" stop="20261208180000 -0600" channel="ZIZ.tv">
-    <title>ZIZ Evening News</title>
-    <desc>The day's headlines, live</desc>
+  <programme start="20261222080000 -0600" stop="20261222090000 -0600" channel="TVC.caribbean">
+    <title>Insights</title>
   </programme>
-  <programme start="20261208180000 -0600" stop="20261208190000 -0600" channel="ZIZ.tv">
-    <title>Federation Focus</title>
-    <desc>In-depth interviews and analysis</desc>
+  <programme start="20261222090000 -0600" stop="20261222093000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
   </programme>
-  <programme start="20261208190000 -0600" stop="20261208200000 -0600" channel="ZIZ.tv">
-    <title>Telecomms Talk &amp; Action Sports</title>
-    <desc>Live local show</desc>
+  <programme start="20261222093000 -0600" stop="20261222100000 -0600" channel="TVC.caribbean">
+    <title>ECCB Connects</title>
   </programme>
-  <programme start="20261208200000 -0600" stop="20261208220000 -0600" channel="ZIZ.tv">
-    <title>Policing With You</title>
-    <desc>Public safety with the Police Force</desc>
+  <programme start="20261222100000 -0600" stop="20261222110000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261222110000 -0600" stop="20261222130000 -0600" channel="TVC.caribbean">
+    <title>Caribbean Concert</title>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222150000 -0600" channel="TVC.caribbean">
+    <title>Sports</title>
+  </programme>
+  <programme start="20261222150000 -0600" stop="20261222153000 -0600" channel="TVC.caribbean">
+    <title>St. Maarten Newsdesk</title>
+  </programme>
+  <programme start="20261222153000 -0600" stop="20261222160000 -0600" channel="TVC.caribbean">
+    <title>ECCB Connects</title>
+  </programme>
+  <programme start="20261222160000 -0600" stop="20261222170000 -0600" channel="TVC.caribbean">
+    <title>Insights</title>
+  </programme>
+  <programme start="20261222170000 -0600" stop="20261222180000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
+  </programme>
+  <programme start="20261222180000 -0600" stop="20261222183000 -0600" channel="TVC.caribbean">
+    <title>Newsline 360</title>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222190000 -0600" channel="TVC.caribbean">
+    <title>On Location</title>
+  </programme>
+  <programme start="20261222190000 -0600" stop="20261222200000 -0600" channel="TVC.caribbean">
+    <title>Let's Talk With Jess</title>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222210000 -0600" channel="TVC.caribbean">
+    <title>CAAG Top 10</title>
+  </programme>
+  <programme start="20261222210000 -0600" stop="20261222220000 -0600" channel="TVC.caribbean">
+    <title>Caribbean News World</title>
   </programme>
   <programme start="20261208220000 -0600" stop="20261209140000 -0600" channel="ZIZ.tv">
     <title>Archive Classics</title>
@@ -2572,128 +2482,37 @@
     <title>Policing With You</title>
     <desc>Public safety with the Police Force</desc>
   </programme>
-  <programme start="20261207040000 -0600" stop="20261207040500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261221220000 -0600" stop="20261222140000 -0600" channel="ZIZ.tv">
+    <title>Archive Classics</title>
+    <desc>Footage from the ZIZ vault, back to the 1970s</desc>
   </programme>
-  <programme start="20261207040500 -0600" stop="20261207050000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261222140000 -0600" stop="20261222150000 -0600" channel="ZIZ.tv">
+    <title>Afternoon Line-Up</title>
+    <desc>Community programming and features</desc>
   </programme>
-  <programme start="20261207050000 -0600" stop="20261207050500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261222150000 -0600" stop="20261222160000 -0600" channel="ZIZ.tv">
+    <title>Community Spotlight</title>
+    <desc>Stories from across the Federation</desc>
   </programme>
-  <programme start="20261207050500 -0600" stop="20261207053000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
+  <programme start="20261222160000 -0600" stop="20261222170000 -0600" channel="ZIZ.tv">
+    <title>Health Wise</title>
+    <desc>The medical and wellness show</desc>
   </programme>
-  <programme start="20261207053000 -0600" stop="20261207060000 -0600" channel="WESN.tt">
-    <title>France 24</title>
+  <programme start="20261222170000 -0600" stop="20261222180000 -0600" channel="ZIZ.tv">
+    <title>ZIZ Evening News</title>
+    <desc>The day's headlines, live</desc>
   </programme>
-  <programme start="20261207060000 -0600" stop="20261207070000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
+  <programme start="20261222180000 -0600" stop="20261222190000 -0600" channel="ZIZ.tv">
+    <title>Federation Focus</title>
+    <desc>In-depth interviews and analysis</desc>
   </programme>
-  <programme start="20261207070000 -0600" stop="20261207070500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
+  <programme start="20261222190000 -0600" stop="20261222200000 -0600" channel="ZIZ.tv">
+    <title>Telecomms Talk &amp; Action Sports</title>
+    <desc>Live local show</desc>
   </programme>
-  <programme start="20261207070500 -0600" stop="20261207073000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261207073000 -0600" stop="20261207080000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207080000 -0600" stop="20261207080500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207080500 -0600" stop="20261207083000 -0600" channel="WESN.tt">
-    <title>10 Questions with Andy Johnson (Repeat)</title>
-  </programme>
-  <programme start="20261207083000 -0600" stop="20261207090000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207090000 -0600" stop="20261207090500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207090500 -0600" stop="20261207093000 -0600" channel="WESN.tt">
-    <title>Psyched (Repeat)</title>
-  </programme>
-  <programme start="20261207093000 -0600" stop="20261207100000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207100000 -0600" stop="20261207100500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207100500 -0600" stop="20261207110000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207110000 -0600" stop="20261207110500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207110500 -0600" stop="20261207120000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207120000 -0600" stop="20261207120500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207120500 -0600" stop="20261207123000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207123000 -0600" stop="20261207140000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261207140000 -0600" stop="20261207140500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207140500 -0600" stop="20261207143000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207143000 -0600" stop="20261207150000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207150000 -0600" stop="20261207150500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207150500 -0600" stop="20261207153000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261207153000 -0600" stop="20261207160000 -0600" channel="WESN.tt">
-    <title>Strictly Legal (Repeat)</title>
-  </programme>
-  <programme start="20261207160000 -0600" stop="20261207160500 -0600" channel="WESN.tt">
-    <title>WESN News</title>
-  </programme>
-  <programme start="20261207160500 -0600" stop="20261207173000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261207173000 -0600" stop="20261207180000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261207180000 -0600" stop="20261207183000 -0600" channel="WESN.tt">
-    <title>WE Comedy Jam</title>
-  </programme>
-  <programme start="20261207183000 -0600" stop="20261207190000 -0600" channel="WESN.tt">
-    <title>Long Story Short</title>
-  </programme>
-  <programme start="20261207190000 -0600" stop="20261207203000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261207203000 -0600" stop="20261207220000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261207220000 -0600" stop="20261207233000 -0600" channel="WESN.tt">
-    <title>AM Prime</title>
-  </programme>
-  <programme start="20261207233000 -0600" stop="20261208000000 -0600" channel="WESN.tt">
-    <title>France 24</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208013000 -0600" channel="WESN.tt">
-    <title>Talking Point</title>
-  </programme>
-  <programme start="20261208013000 -0600" stop="20261208030000 -0600" channel="WESN.tt">
-    <title>The Face of Sports</title>
-  </programme>
-  <programme start="20261208030000 -0600" stop="20261208033000 -0600" channel="WESN.tt">
-    <title>Psyched</title>
-  </programme>
-  <programme start="20261208033000 -0600" stop="20261208040000 -0600" channel="WESN.tt">
-    <title>Religious Program: Joyful Mysteries</title>
+  <programme start="20261222200000 -0600" stop="20261222220000 -0600" channel="ZIZ.tv">
+    <title>Policing With You</title>
+    <desc>Public safety with the Police Force</desc>
   </programme>
   <programme start="20261208040000 -0600" stop="20261208040500 -0600" channel="WESN.tt">
     <title>WESN News</title>
@@ -3928,131 +3747,128 @@
   <programme start="20261222030000 -0600" stop="20261222033000 -0600" channel="WESN.tt">
     <title>Psyched</title>
   </programme>
-  <programme start="20261207230000 -0600" stop="20261208000000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261222033000 -0600" stop="20261222040000 -0600" channel="WESN.tt">
+    <title>Religious Program: Joyful Mysteries</title>
   </programme>
-  <programme start="20261208000000 -0600" stop="20261208003000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261222040000 -0600" stop="20261222040500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208003000 -0600" stop="20261208010000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261222040500 -0600" stop="20261222050000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261208010000 -0600" stop="20261208013000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261222050000 -0600" stop="20261222050500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208013000 -0600" stop="20261208020000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261222050500 -0600" stop="20261222053000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261208020000 -0600" stop="20261208023000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208023000 -0600" stop="20261208030000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261222060000 -0600" stop="20261222070000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261208030000 -0600" stop="20261208040000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261222070000 -0600" stop="20261222070500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208040000 -0600" stop="20261208043000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261222070500 -0600" stop="20261222073000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261208043000 -0600" stop="20261208050000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261222073000 -0600" stop="20261222080000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208050000 -0600" stop="20261208053000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261222080000 -0600" stop="20261222080500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208053000 -0600" stop="20261208060000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261222080500 -0600" stop="20261222083000 -0600" channel="WESN.tt">
+    <title>Strictly Legal (Repeat)</title>
   </programme>
-  <programme start="20261208060000 -0600" stop="20261208063000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
+  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208063000 -0600" stop="20261208070000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261222090000 -0600" stop="20261222090500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208070000 -0600" stop="20261208080000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261222090500 -0600" stop="20261222093000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208080000 -0600" stop="20261208083000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261222093000 -0600" stop="20261222100000 -0600" channel="WESN.tt">
+    <title>What's Up Doc (Season 3)</title>
   </programme>
-  <programme start="20261208083000 -0600" stop="20261208090000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261222100000 -0600" stop="20261222100500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208090000 -0600" stop="20261208093000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261222100500 -0600" stop="20261222110000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261222110000 -0600" stop="20261222110500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208100000 -0600" stop="20261208103000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261222110500 -0600" stop="20261222120000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208103000 -0600" stop="20261208110000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261222120000 -0600" stop="20261222120500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208110000 -0600" stop="20261208120000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261222120500 -0600" stop="20261222123000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208120000 -0600" stop="20261208123000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261222123000 -0600" stop="20261222140000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261208123000 -0600" stop="20261208130000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261222140000 -0600" stop="20261222140500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208130000 -0600" stop="20261208133000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261222140500 -0600" stop="20261222143000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208133000 -0600" stop="20261208140000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261222143000 -0600" stop="20261222150000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208140000 -0600" stop="20261208143000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
+  <programme start="20261222150000 -0600" stop="20261222150500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208143000 -0600" stop="20261208150000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261222150500 -0600" stop="20261222153000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208150000 -0600" stop="20261208160000 -0600" channel="TheLoop.watc">
-    <title>Ozzie and Harriet</title>
+  <programme start="20261222153000 -0600" stop="20261222160000 -0600" channel="WESN.tt">
+    <title>10 Questions with Andy Johnson</title>
   </programme>
-  <programme start="20261208160000 -0600" stop="20261208163000 -0600" channel="TheLoop.watc">
-    <title>The Jack Benny Show</title>
+  <programme start="20261222160000 -0600" stop="20261222160500 -0600" channel="WESN.tt">
+    <title>WESN News</title>
   </programme>
-  <programme start="20261208163000 -0600" stop="20261208170000 -0600" channel="TheLoop.watc">
-    <title>The Mickey Rooney Show</title>
+  <programme start="20261222160500 -0600" stop="20261222173000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261208170000 -0600" stop="20261208173000 -0600" channel="TheLoop.watc">
-    <title>Sherlock Holmes</title>
+  <programme start="20261222173000 -0600" stop="20261222180000 -0600" channel="WESN.tt">
+    <title>Strictly Legal</title>
   </programme>
-  <programme start="20261208173000 -0600" stop="20261208180000 -0600" channel="TheLoop.watc">
-    <title>Count of Monte Cristo</title>
+  <programme start="20261222180000 -0600" stop="20261222183000 -0600" channel="WESN.tt">
+    <title>What's Up Doc (Season 3)</title>
   </programme>
-  <programme start="20261208180000 -0600" stop="20261208183000 -0600" channel="TheLoop.watc">
-    <title>The Adventures of Robin Hood</title>
+  <programme start="20261222183000 -0600" stop="20261222190000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208183000 -0600" stop="20261208190000 -0600" channel="TheLoop.watc">
-    <title>Annie Oakley</title>
+  <programme start="20261222190000 -0600" stop="20261222203000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261208190000 -0600" stop="20261208200000 -0600" channel="TheLoop.watc">
-    <title>Bonanza</title>
+  <programme start="20261222203000 -0600" stop="20261222220000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261208200000 -0600" stop="20261208203000 -0600" channel="TheLoop.watc">
-    <title>The Cisco Kid</title>
+  <programme start="20261222220000 -0600" stop="20261222233000 -0600" channel="WESN.tt">
+    <title>AM Prime</title>
   </programme>
-  <programme start="20261208203000 -0600" stop="20261208210000 -0600" channel="TheLoop.watc">
-    <title>Frontier Doctor</title>
+  <programme start="20261222233000 -0600" stop="20261223000000 -0600" channel="WESN.tt">
+    <title>France 24</title>
   </programme>
-  <programme start="20261208210000 -0600" stop="20261208213000 -0600" channel="TheLoop.watc">
-    <title>Dangerous Assignment</title>
+  <programme start="20261223000000 -0600" stop="20261223013000 -0600" channel="WESN.tt">
+    <title>Talking Point</title>
   </programme>
-  <programme start="20261208213000 -0600" stop="20261208220000 -0600" channel="TheLoop.watc">
-    <title>Public Defender</title>
+  <programme start="20261223013000 -0600" stop="20261223030000 -0600" channel="WESN.tt">
+    <title>The Face of Sports</title>
   </programme>
-  <programme start="20261208220000 -0600" stop="20261208223000 -0600" channel="TheLoop.watc">
-    <title>I Married Joan</title>
-  </programme>
-  <programme start="20261208223000 -0600" stop="20261208230000 -0600" channel="TheLoop.watc">
-    <title>My Little Margie</title>
+  <programme start="20261223030000 -0600" stop="20261223033000 -0600" channel="WESN.tt">
+    <title>Strictly Legal</title>
   </programme>
   <programme start="20261208230000 -0600" stop="20261209000000 -0600" channel="TheLoop.watc">
     <title>Ozzie and Harriet</title>
@@ -5518,56 +5334,131 @@
   <programme start="20261221223000 -0600" stop="20261221230000 -0600" channel="TheLoop.watc">
     <title>My Little Margie</title>
   </programme>
-  <programme start="20261207235800 -0500" stop="20261208020000 -0500" channel="WWON.ny48">
-    <title lang="en">The Midnight Movie</title>
+  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
   </programme>
-  <programme start="20261208020000 -0500" stop="20261208060000 -0500" channel="WWON.ny48">
-    <title lang="en">Late Movies &amp; Late Late Movies</title>
+  <programme start="20261222000000 -0600" stop="20261222003000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
   </programme>
-  <programme start="20261208060000 -0500" stop="20261208100000 -0500" channel="WWON.ny48">
-    <title lang="en">The Early Show</title>
+  <programme start="20261222003000 -0600" stop="20261222010000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
   </programme>
-  <programme start="20261208100000 -0500" stop="20261208110000 -0500" channel="WWON.ny48">
-    <title lang="en">Hawkeye &amp; The Last Of The Mohicans</title>
+  <programme start="20261222010000 -0600" stop="20261222013000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
   </programme>
-  <programme start="20261208110000 -0500" stop="20261208120000 -0500" channel="WWON.ny48">
-    <title lang="en">Yancy Derringer</title>
+  <programme start="20261222013000 -0600" stop="20261222020000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
   </programme>
-  <programme start="20261208120000 -0500" stop="20261208130000 -0500" channel="WWON.ny48">
-    <title lang="en">Sky King</title>
+  <programme start="20261222020000 -0600" stop="20261222023000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
   </programme>
-  <programme start="20261208130000 -0500" stop="20261208140000 -0500" channel="WWON.ny48">
-    <title lang="en">It's About Time</title>
+  <programme start="20261222023000 -0600" stop="20261222030000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
   </programme>
-  <programme start="20261208140000 -0500" stop="20261208150000 -0500" channel="WWON.ny48">
-    <title lang="en">Follow That Man</title>
+  <programme start="20261222030000 -0600" stop="20261222040000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
   </programme>
-  <programme start="20261208150000 -0500" stop="20261208160000 -0500" channel="WWON.ny48">
-    <title lang="en">Lights Out</title>
+  <programme start="20261222040000 -0600" stop="20261222043000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
   </programme>
-  <programme start="20261208160000 -0500" stop="20261208170000 -0500" channel="WWON.ny48">
-    <title lang="en">Sherlock Holmes</title>
+  <programme start="20261222043000 -0600" stop="20261222050000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
   </programme>
-  <programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="WWON.ny48">
-    <title lang="en">Decoy</title>
+  <programme start="20261222050000 -0600" stop="20261222053000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
   </programme>
-  <programme start="20261208180000 -0500" stop="20261208190000 -0500" channel="WWON.ny48">
-    <title lang="en">The Red Skelton Show</title>
+  <programme start="20261222053000 -0600" stop="20261222060000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
   </programme>
-  <programme start="20261208190000 -0500" stop="20261208193000 -0500" channel="WWON.ny48">
-    <title lang="en">The Chad &amp; Bunny Show</title>
+  <programme start="20261222060000 -0600" stop="20261222063000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
   </programme>
-  <programme start="20261208193000 -0500" stop="20261208200000 -0500" channel="WWON.ny48">
-    <title lang="en">Super Mega Trivia Slam</title>
+  <programme start="20261222063000 -0600" stop="20261222070000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
   </programme>
-  <programme start="20261208200000 -0500" stop="20261208230000 -0500" channel="WWON.ny48">
-    <title lang="en">Primetime Movie Showcases</title>
+  <programme start="20261222070000 -0600" stop="20261222080000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
   </programme>
-  <programme start="20261208230000 -0500" stop="20261208233000 -0500" channel="WWON.ny48">
-    <title lang="en">Rock "N" Roll Video Show</title>
+  <programme start="20261222080000 -0600" stop="20261222083000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
   </programme>
-  <programme start="20261208233000 -0500" stop="20261208235800 -0500" channel="WWON.ny48">
-    <title lang="en">Bobby's Mic</title>
+  <programme start="20261222083000 -0600" stop="20261222090000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
+  </programme>
+  <programme start="20261222090000 -0600" stop="20261222093000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
+  </programme>
+  <programme start="20261222093000 -0600" stop="20261222100000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
+  </programme>
+  <programme start="20261222100000 -0600" stop="20261222103000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
+  </programme>
+  <programme start="20261222103000 -0600" stop="20261222110000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
+  </programme>
+  <programme start="20261222110000 -0600" stop="20261222120000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
+  </programme>
+  <programme start="20261222120000 -0600" stop="20261222123000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
+  </programme>
+  <programme start="20261222123000 -0600" stop="20261222130000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
+  </programme>
+  <programme start="20261222130000 -0600" stop="20261222133000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
+  </programme>
+  <programme start="20261222133000 -0600" stop="20261222140000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
+  </programme>
+  <programme start="20261222140000 -0600" stop="20261222143000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
+  </programme>
+  <programme start="20261222143000 -0600" stop="20261222150000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
+  </programme>
+  <programme start="20261222150000 -0600" stop="20261222160000 -0600" channel="TheLoop.watc">
+    <title>Ozzie and Harriet</title>
+  </programme>
+  <programme start="20261222160000 -0600" stop="20261222163000 -0600" channel="TheLoop.watc">
+    <title>The Jack Benny Show</title>
+  </programme>
+  <programme start="20261222163000 -0600" stop="20261222170000 -0600" channel="TheLoop.watc">
+    <title>The Mickey Rooney Show</title>
+  </programme>
+  <programme start="20261222170000 -0600" stop="20261222173000 -0600" channel="TheLoop.watc">
+    <title>Sherlock Holmes</title>
+  </programme>
+  <programme start="20261222173000 -0600" stop="20261222180000 -0600" channel="TheLoop.watc">
+    <title>Count of Monte Cristo</title>
+  </programme>
+  <programme start="20261222180000 -0600" stop="20261222183000 -0600" channel="TheLoop.watc">
+    <title>The Adventures of Robin Hood</title>
+  </programme>
+  <programme start="20261222183000 -0600" stop="20261222190000 -0600" channel="TheLoop.watc">
+    <title>Annie Oakley</title>
+  </programme>
+  <programme start="20261222190000 -0600" stop="20261222200000 -0600" channel="TheLoop.watc">
+    <title>Bonanza</title>
+  </programme>
+  <programme start="20261222200000 -0600" stop="20261222203000 -0600" channel="TheLoop.watc">
+    <title>The Cisco Kid</title>
+  </programme>
+  <programme start="20261222203000 -0600" stop="20261222210000 -0600" channel="TheLoop.watc">
+    <title>Frontier Doctor</title>
+  </programme>
+  <programme start="20261222210000 -0600" stop="20261222213000 -0600" channel="TheLoop.watc">
+    <title>Dangerous Assignment</title>
+  </programme>
+  <programme start="20261222213000 -0600" stop="20261222220000 -0600" channel="TheLoop.watc">
+    <title>Public Defender</title>
+  </programme>
+  <programme start="20261222220000 -0600" stop="20261222223000 -0600" channel="TheLoop.watc">
+    <title>I Married Joan</title>
+  </programme>
+  <programme start="20261222223000 -0600" stop="20261222230000 -0600" channel="TheLoop.watc">
+    <title>My Little Margie</title>
   </programme>
   <programme start="20261208235800 -0500" stop="20261209020000 -0500" channel="WWON.ny48">
     <title lang="en">The Midnight Movie</title>
@@ -6953,6 +6844,51 @@
     <title lang="en">After Hours With T.C Restani</title>
   </programme>
   <programme start="20270106235800 -0500" stop="20270107020000 -0500" channel="WWON.ny48">
+    <title lang="en">The Midnight Movie</title>
+  </programme>
+  <programme start="20270107020000 -0500" stop="20270107060000 -0500" channel="WWON.ny48">
+    <title lang="en">Late Movies &amp; Late Late Movies</title>
+  </programme>
+  <programme start="20270107060000 -0500" stop="20270107100000 -0500" channel="WWON.ny48">
+    <title lang="en">The Early Show</title>
+  </programme>
+  <programme start="20270107100000 -0500" stop="20270107110000 -0500" channel="WWON.ny48">
+    <title lang="en">Hawkeye &amp; The Last Of The Mohicans</title>
+  </programme>
+  <programme start="20270107110000 -0500" stop="20270107120000 -0500" channel="WWON.ny48">
+    <title lang="en">Yancy Derringer</title>
+  </programme>
+  <programme start="20270107120000 -0500" stop="20270107130000 -0500" channel="WWON.ny48">
+    <title lang="en">Sky King</title>
+  </programme>
+  <programme start="20270107130000 -0500" stop="20270107140000 -0500" channel="WWON.ny48">
+    <title lang="en">It's About Time</title>
+  </programme>
+  <programme start="20270107140000 -0500" stop="20270107150000 -0500" channel="WWON.ny48">
+    <title lang="en">Follow That Man</title>
+  </programme>
+  <programme start="20270107150000 -0500" stop="20270107160000 -0500" channel="WWON.ny48">
+    <title lang="en">Lights Out</title>
+  </programme>
+  <programme start="20270107160000 -0500" stop="20270107170000 -0500" channel="WWON.ny48">
+    <title lang="en">Sherlock Holmes</title>
+  </programme>
+  <programme start="20270107170000 -0500" stop="20270107180000 -0500" channel="WWON.ny48">
+    <title lang="en">Decoy</title>
+  </programme>
+  <programme start="20270107180000 -0500" stop="20270107190000 -0500" channel="WWON.ny48">
+    <title lang="en">The Red Skelton Show</title>
+  </programme>
+  <programme start="20270107190000 -0500" stop="20270107193000 -0500" channel="WWON.ny48">
+    <title lang="en">The Chad &amp; Bunny Show</title>
+  </programme>
+  <programme start="20270107193000 -0500" stop="20270107200000 -0500" channel="WWON.ny48">
+    <title lang="en">Super Mega Trivia Slam</title>
+  </programme>
+  <programme start="20270107200000 -0500" stop="20270107235800 -0500" channel="WWON.ny48">
+    <title lang="en">Primetime Movie Showcases</title>
+  </programme>
+  <programme start="20270107235800 -0500" stop="20270108020000 -0500" channel="WWON.ny48">
     <title lang="en">The Midnight Movie</title>
   </programme>
 </tv>
