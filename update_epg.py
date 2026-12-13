@@ -8,6 +8,7 @@ Channels:
   ZIZ.tv - ZIZ TV (St. Kitts & Nevis), weekly grid from zizonline.com/tv/schedule (edited by hand)
   WESN.tt - WESN TV (Trinidad), weekday grid from wesncc.com (schedule lives in generate_wesn.py)
   TheLoop.watc - The Loop (WATC), weekly grid from watc.tv (edited by hand)
+  ES.TV - ES.TV, daily loop from TV Passport (schedule lives in generate_estv.py)
 
 Env vars (optional): SOURCE_TZ (TV Passport display zone, default America/New_York),
 OUT_TZ (default America/Chicago), DAYS (default 14).
@@ -257,6 +258,10 @@ def fetch_loop(days):
     return events, end
 
 
+# ---- ES.TV: daily loop from TV Passport (schedule lives in generate_estv.py) ----
+from generate_estv import fetch_estv
+
+
 CHANNELS = [
     ("swaagtv", "SWAAGTV", fetch_swaag),
     ("nost", "NOST - The Nostalgia Network", fetch_nost),
@@ -264,6 +269,7 @@ CHANNELS = [
     ("ZIZ.tv", "ZIZ TV (Channel 5)", fetch_ziz),
     ("WESN.tt", "WESN TV", fetch_wesn),
     ("TheLoop.watc", "The Loop (WATC)", fetch_loop),
+    ("ES.TV", "ES.TV", fetch_estv),
 ]
 
 
