@@ -33,13 +33,14 @@ for h, m, t in [(2,0,"Late Movies & Late Late Movies"),(6,0,"The Early Show"),
     (19,0,"The Chad & Bunny Show"),(19,30,"Super Mega Trivia Slam"),
     (20,0,"Primetime Movie Showcases"),(23,58,"The Midnight Movie")]:
     add(MF, h, m, t)
-# Late nights (Mon-Wed only; Thu/Fri run Primetime Movie Showcases until the Midnight Movie)
+# Late nights (Mon-Thu; Fri runs Primetime Movie Showcases until the Midnight Movie)
 add([0], 23, 0, "The Steve Katsos Show")
 add([0], 23, 45, "The Andy Due Show")
 add([1], 23, 0, 'Rock "N" Roll Video Show')
-add([1], 23, 30, "Bobby's Mic")
+add([1], 23, 30, "Campbell's Comedy Corner")
 add([2], 23, 0, "Late Night Boomin'")
 add([2], 23, 30, "After Hours With T.C Restani")
+add([3], 23, 0, "Bobby's Mic")
 for h, m, t in [(2,0,"The Late Movie"),(4,0,"The Late Late Show"),(5,30,"The Early Show"),
     (7,0,"Nutty's Treehouse"),(8,0,"Cartoon Starcade"),(9,0,"Don's Breakfast Serials"),
     (11,0,"Movies or Sports (To Be Determined)"),(17,0,"American Pro Wrestling"),
@@ -49,7 +50,7 @@ for h, m, t in [(2,0,"The Late Movie"),(4,0,"The Late Late Show"),(5,30,"The Ear
 for h, m, t in [(1,30,"Livingston Presents"),(3,0,"Creature Triple Features"),
     (9,0,"Cooking with Vlada"),(9,30,"Shatkin FIRST Down"),(10,0,"Off the Cuff with Craig Mitchell"),
     (11,0,"Sidewalks Entertainment"),(12,0,"The Neil Haley Show"),(13,0,"Passionate Living"),
-    (14,0,"History Highway"),(15,0,"Upstaged"),(15,30,"The House on the Hill"),
+    (14,0,"History Highway"),(15,0,"Courageously Fabulous"),
     (16,0,"Baby Blues Art Presents"),(17,0,"Woodsongs TV Show"),(18,0,"Demented Features"),
     (20,0,"The Mummy & The Monkey"),(22,0,"After Hours Cinema"),
     (23,30,"Cinema Insomnia with Mr. Lobo")]:

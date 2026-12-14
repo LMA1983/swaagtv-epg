@@ -9,6 +9,7 @@ Channels:
   WESN.tt - WESN TV (Trinidad), weekday grid from wesncc.com (schedule lives in generate_wesn.py)
   TheLoop.watc - The Loop (WATC), weekly grid from watc.tv (edited by hand)
   ES.TV - ES.TV, daily loop from TV Passport (schedule lives in generate_estv.py)
+  TelesurEnglish.ve - teleSUR English, daily loop (schedule lives in generate_telesur.py)
 
 Env vars (optional): SOURCE_TZ (TV Passport display zone, default America/New_York),
 OUT_TZ (default America/Chicago), DAYS (default 14).
@@ -261,6 +262,9 @@ def fetch_loop(days):
 # ---- ES.TV: daily loop from TV Passport (schedule lives in generate_estv.py) ----
 from generate_estv import fetch_estv
 
+# ---- teleSUR English: daily loop (schedule lives in generate_telesur.py) ----
+from generate_telesur import fetch_telesur
+
 
 CHANNELS = [
     ("swaagtv", "SWAAGTV", fetch_swaag),
@@ -270,6 +274,7 @@ CHANNELS = [
     ("WESN.tt", "WESN TV", fetch_wesn),
     ("TheLoop.watc", "The Loop (WATC)", fetch_loop),
     ("ES.TV", "ES.TV", fetch_estv),
+    ("TelesurEnglish.ve", "teleSUR English", fetch_telesur),
 ]
 
 
